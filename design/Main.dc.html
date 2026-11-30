@@ -277,12 +277,10 @@ a{color:#123c32}a:hover{color:#30563f}
 <sc-for list="{{ meals }}" as="m" hint-placeholder-count="5">
 <article style="flex: 0 0 250px; min-width: 250px; scroll-snap-align: start; display: flex; flex-direction: column">
 <div style="position: relative; flex: 1 0 auto; width: 100%; aspect-ratio: 1 / 1; box-sizing: border-box; border-radius: 20px; background: #e4efdc; padding: 58px 20px 20px; display: flex; flex-direction: column; gap: 8px">
-<span style="position: absolute; top: 12px; left: 12px; padding: 5px 10px; border-radius: 99px; background: #ffffff; font-size: 13px; font-weight: 700; color: #123c32">{{ m.kcal }}</span>
 <sc-if value="{{ m.posno }}" hint-placeholder-val="{{ false }}"><span style="position: absolute; top: 12px; right: 12px; padding: 5px 10px; border-radius: 99px; background: #123c32; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #accb7d">POSNO</span></sc-if>
 <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: #30563f">{{ m.tag }}</span>
 <h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 700; color: #123c32">{{ m.name }}</h3>
 <sc-if value="{{ m.sejk }}" hint-placeholder-val="{{ false }}"><span style="margin-top: -2px; font-size: 13px; font-weight: 600; color: #30563f">{{ m.sejkTxt }}</span></sc-if>
-<span style="margin-top: auto; padding-top: 10px; font-size: 13px; font-weight: 500; color: #30563f">{{ m.macros }}</span>
 </div>
 </article>
 </sc-for>
@@ -706,147 +704,127 @@ a{color:#123c32}a:hover{color:#30563f}
 <script type="text/x-dc" data-dc-script data-props='{"partFrom":{"editor":"int","default":0,"min":0,"max":16,"section":"Prikaz"},"partTo":{"editor":"int","default":7,"min":0,"max":16,"section":"Prikaz"},"$preview":{"width":1440,"height":5350}}'>
 class Component extends DCLogic {
   jelovnik() {
-    // po filteru: [jelo, meni, obrok, kcal, P, UH, M] za paket od 2.000 kcal, redom kao na slici-mapi
+    // po filteru: [jelo, meni, obrok, posno], primeri iz prve nedelje; Nutribox jelovnik 30.11. do 20.12.2026 (jelovnik-2026-11-30.json)
     return {
       "sve": [
-        ["Ovsena pita sa šargarepom i blitvom, mus od sira i ćureća šunka",0,0,500,37,42,20],
-        ["Posni kolač od bundeve sa kremom od urmi",0,1,361,5,63,10],
-        ["Svinjski file u sosu od jabuke i timijana",0,2,579,48,64,14],
-        ["Ćuretina u teriyaki sosu sa jasmin pirinčem",0,3,576,54,67,10],
-        ["Kajgana sa musom od lososa i chia hlebom",1,0,488,33,35,24],
-        ["Banana bread sa kakao kremom",1,1,654,56,76,14],
-        ["Tuna na pireu od krompira sa boranijom",1,2,419,33,46,11],
-        ["Wok sa edamameom i pirinčanim nudlama",1,3,441,18,76,7],
-        ["Ovsena kaša sa bananom, kakaom i grčkim jogurtom",2,0,252,17,31,7],
-        ["Chia puding sa vanilom i šumskim voćem",2,1,644,58,58,20],
-        ["Falafel na pireu od šargarepe sa kinoom",2,2,530,21,76,16],
-        ["Tortilja sa halumijem i caciki dipom",2,3,556,28,65,21],
-        ["Doručak burito sa kajganom od tofua i avokadom",3,0,456,15,64,15],
-        ["Posni mafin od borovnice sa kokosovim kremom",3,1,838,81,79,22],
-        ["Sojini medaljoni u sosu od pečene paprike",3,2,325,19,37,11],
-        ["Kuglice od sočiva sa bulgurom i tahini dipom",3,3,362,18,53,9],
-        ["Bezglutenski sendvič sa musom od lososa i kuvanim jajetom",4,0,571,38,67,17],
-        ["Kolač od jabuke i cimeta od bezglutenskog brašna",4,1,326,4,55,10]
+        ["Kukuruzna pita sa musom od jaja i salatom",0,0,0],
+        ["Chia puding sa kokosom i kakaom",0,1,0],
+        ["Svinjski gulaš",0,2,0],
+        ["Piletina na mediteranskom kus kusu sa čimičurijem",0,3,0],
+        ["Otvoreni sendvič na hlebu od kiselog testa sa musom od jaja, musom od sira i krastavcem",1,0,0],
+        ["Losos sa sosom od sušenog paradajza, uz pire od karfiola i integralni pirinač",1,2,0],
+        ["Činija sa halumijem, pečenim batatom, crvenim kupusom i jogurt dipom",1,3,0],
+        ["Kuglice od leblebije u sosu od sušenog paradajza, uz pire od karfiola i integralni pirinač",2,2,0],
+        ["Činija sa pečenim tofuom, batatom, crvenim kupusom i tahini dipom",2,3,0],
+        ["Ovsena kaša na bademovom mleku sa bananom, kikiriki puterom i biljnim proteinom",3,0,0],
+        ["Raw kolač sa višnjom i kakaom",3,1,1],
+        ["Oslić sa sosom od limuna i peršuna, uz pire od krompira i pečenu šargarepu",4,2,1],
+        ["Činija sa tunom, jasmin pirinčem, krastavcem i susam dresingom",4,3,1],
+        ["Wrap sa musom od jaja i salatom",0,0,0],
+        ["Ovsena kaša sa kikiriki puterom i kokosom",0,1,0],
+        ["Juneće ćufte na pireu od tikvice i praziluka sa heljdom",0,2,0],
+        ["Lak kare na basmati pirinču sa povrćem u soja sosu",0,3,0],
+        ["Kajgana sa musom od lososa, pečenim paradajzom i integralnim hlepčićem",1,0,0]
       ],
       "0": [
-        ["Ovsena pita sa šargarepom i blitvom, mus od sira i ćureća šunka",0,0,500,37,42,20],
-        ["Posni kolač od bundeve sa kremom od urmi",0,1,361,5,63,10],
-        ["Svinjski file u sosu od jabuke i timijana",0,2,579,48,64,14],
-        ["Ćuretina u teriyaki sosu sa jasmin pirinčem",0,3,576,54,67,10],
-        ["Kajgana sa pilećom šunkom i chia hlebom",0,0,545,41,40,25],
-        ["Banana bread sa kakao kremom",0,1,328,6,58,8],
-        ["Juneći but sa sosom od karamelizovanog povrća",0,2,553,44,52,19],
-        ["Wok sa piletinom i pirinčanim nudlama",0,3,573,48,80,7],
-        ["Ovsena kaša sa bananom, kakaom i grčkim jogurtom",0,0,543,31,74,14],
-        ["Chia puding sa vanilom i šumskim voćem",0,1,318,8,40,14],
-        ["Brancin na pireu od šargarepe sa kinoom",0,2,529,41,53,17],
-        ["Tortilja sa tunom i caciki dipom",0,3,612,58,64,14],
-        ["Doručak burito sa salatom od jaja i ćurećom šunkom",0,0,537,35,64,16],
-        ["Mafin od borovnice sa vanila kremom",0,1,349,6,52,13],
-        ["Pileći file u sosu od pečene paprike",0,2,536,53,44,17],
-        ["Juneće ćufte sa bulgurom i tahini dipom",0,3,567,45,60,16],
-        ["Sendvič na kiselom testu sa musom od lososa i kuvanim jajetom",0,0,571,38,67,17],
-        ["Kolač od jabuke i cimeta sa vanila kremom",0,1,326,4,55,10]
+        ["Kukuruzna pita sa musom od jaja i salatom",0,0,0],
+        ["Chia puding sa kokosom i kakaom",0,1,0],
+        ["Svinjski gulaš",0,2,0],
+        ["Piletina na mediteranskom kus kusu sa čimičurijem",0,3,0],
+        ["Wrap sa musom od jaja i salatom",0,0,0],
+        ["Ovsena kaša sa kikiriki puterom i kokosom",0,1,0],
+        ["Juneće ćufte na pireu od tikvice i praziluka sa heljdom",0,2,0],
+        ["Lak kare na basmati pirinču sa povrćem u soja sosu",0,3,0],
+        ["Ovsena kaša sa jabukom, cimetom i orasima, uz grčki jogurt",0,0,0],
+        ["Raw kocka od šargarepe sa kremom od indijskog oraha",0,1,1],
+        ["Brancin sa sosom od limuna i kapara, uz pire od brokolija i kinou",0,2,0],
+        ["Falafel sa kus kusom, pečenom cveklom i tahini dipom",0,3,0],
+        ["Tortilja sa kajganom, ćurećom šunkom, salatom i začinjenim majonezom",0,0,0],
+        ["Kolač od jabuke i cimeta sa vanila kremom",0,1,0],
+        ["Svinjski file sa sosom od senfa i meda, uz pire od bundeve i orzo sa spanaćem",0,2,0],
+        ["Junetina na kineski način sa brokolijem, paprikom i jasmin pirinčem",0,3,0],
+        ["Bejgl sa musom od lososa, kuvanim jajetom i rukolom",0,0,0],
+        ["Posni čokoladni mafin sa kremom od kikiriki putera",0,1,1]
       ],
       "1": [
-        ["Ovsena pita sa šargarepom i blitvom, uz mus od sira",1,0,244,14,21,12],
-        ["Posni kolač od bundeve sa kremom od urmi",1,1,686,55,81,16],
-        ["Losos sa limunom, pire od batata i bulgur",1,2,553,38,53,21],
-        ["Činija sa leblebijama u teriyaki sosu",1,3,523,27,81,10],
-        ["Kajgana sa musom od lososa i chia hlebom",1,0,488,33,35,24],
-        ["Banana bread sa kakao kremom",1,1,654,56,76,14],
-        ["Tuna na pireu od krompira sa boranijom",1,2,419,33,46,11],
-        ["Wok sa edamameom i pirinčanim nudlama",1,3,441,18,76,7],
-        ["Ovsena kaša sa bananom, kakaom i grčkim jogurtom",1,0,321,20,41,8],
-        ["Chia puding sa vanilom i šumskim voćem",1,1,644,58,58,20],
-        ["Orada na pireu od šargarepe sa kinoom",1,2,453,31,53,13],
-        ["Tortilja sa halumijem i caciki dipom",1,3,560,28,65,21],
-        ["Doručak burito sa musom od jaja i tunom",1,0,510,32,62,15],
-        ["Mafin od borovnice sa vanila kremom",1,1,675,56,70,19],
-        ["Tuna u sosu od pečene paprike",1,2,375,32,36,11],
-        ["Kuglice od sočiva sa bulgurom i tahini dipom",1,3,440,22,63,11],
-        ["Sendvič na kiselom testu sa musom od lososa i kuvanim jajetom",1,0,474,29,61,13],
-        ["Kolač od jabuke i cimeta sa vanila kremom",1,1,652,54,73,16]
+        ["Otvoreni sendvič na hlebu od kiselog testa sa musom od jaja, musom od sira i krastavcem",1,0,0],
+        ["Chia puding sa kokosom i kakaom",1,1,0],
+        ["Losos sa sosom od sušenog paradajza, uz pire od karfiola i integralni pirinač",1,2,0],
+        ["Činija sa halumijem, pečenim batatom, crvenim kupusom i jogurt dipom",1,3,0],
+        ["Kajgana sa musom od lososa, pečenim paradajzom i integralnim hlepčićem",1,0,0],
+        ["Ovsena kaša sa kikiriki puterom i kokosom",1,1,0],
+        ["Oslić sa velute sosom od mirođije, uz pire od pečene šargarepe i bulgur",1,2,0],
+        ["Tortilja sa pasuljem, pečenom paprikom i salsom od kukuruza",1,3,0],
+        ["Ovsena kaša sa borovnicama, bademom i grčkim jogurtom",1,0,0],
+        ["Raw kocka od šargarepe sa kremom od indijskog oraha",1,1,1],
+        ["Orada sa sosom od maslina, uz pire od brokolija i kinou",1,2,0],
+        ["Ćufte od sočiva i povrća sa kus kusom, pečenom cveklom i dipom od mente",1,3,0],
+        ["Tortilja sa kajganom, musom od sira, salatom i začinjenim majonezom",1,0,0],
+        ["Kolač od jabuke i cimeta sa vanila kremom",1,1,0],
+        ["Brancin sa sosom od senfa, uz pire od bundeve i orzo sa spanaćem",1,2,0],
+        ["Leblebija na kineski način sa brokolijem, paprikom i jasmin pirinčem",1,3,0],
+        ["Bejgl sa salatom od jaja, rukolom i krastavcem",1,0,0],
+        ["Posni čokoladni mafin sa kremom od kikiriki putera",1,1,1]
       ],
       "2": [
-        ["Ovsena pita sa šargarepom i blitvom, uz mus od sira",2,0,372,21,32,18],
-        ["Posni kolač od bundeve sa kremom od urmi",2,1,686,55,81,16],
-        ["Sojini medaljoni u sosu od jabuke i timijana",2,2,477,24,70,11],
-        ["Činija sa tofuom u teriyaki sosu",2,3,460,25,64,11],
-        ["Kajgana sa musom od sira i chia hlebom",2,0,360,24,23,19],
-        ["Banana bread sa kakao kremom",2,1,654,56,76,14],
-        ["Kuglice od sočiva u sosu od karamelizovanog povrća",2,2,493,22,65,16],
-        ["Wok sa edamameom i pirinčanim nudlama",2,3,488,21,82,8],
-        ["Ovsena kaša sa bananom, kakaom i grčkim jogurtom",2,0,252,17,31,7],
-        ["Chia puding sa vanilom i šumskim voćem",2,1,644,58,58,20],
-        ["Falafel na pireu od šargarepe sa kinoom",2,2,530,21,76,16],
-        ["Tortilja sa halumijem i caciki dipom",2,3,556,28,65,21],
-        ["Doručak burito sa musom od jaja i avokadom",2,0,457,15,64,16],
-        ["Mafin od borovnice sa vanila kremom",2,1,675,56,70,19],
-        ["Sojini medaljoni u sosu od pečene paprike",2,2,415,31,42,14],
-        ["Kuglice od sočiva sa bulgurom i tahini dipom",2,3,438,21,65,10],
-        ["Sendvič na kiselom testu sa musom od sira i krastavcem",2,0,461,24,61,14],
-        ["Kolač od jabuke i cimeta sa vanila kremom",2,1,652,54,73,16]
+        ["Otvoreni sendvič na hlebu od kiselog testa sa musom od jaja, musom od sira i krastavcem",2,0,0],
+        ["Chia puding sa kokosom i kakaom",2,1,0],
+        ["Kuglice od leblebije u sosu od sušenog paradajza, uz pire od karfiola i integralni pirinač",2,2,0],
+        ["Činija sa pečenim tofuom, batatom, crvenim kupusom i tahini dipom",2,3,0],
+        ["Kajgana sa musom od sira, pečenim paradajzom i integralnim hlepčićem",2,0,0],
+        ["Ovsena kaša sa kikiriki puterom i kokosom",2,1,0],
+        ["Sejtan sa sosom od zelenog bibera, uz pire od pečene šargarepe i bulgur",2,2,0],
+        ["Tortilja sa pasuljem, pečenom paprikom i salsom od kukuruza",2,3,0],
+        ["Ovsena kaša sa borovnicama, bademom i grčkim jogurtom",2,0,0],
+        ["Raw kocka od šargarepe sa kremom od indijskog oraha",2,1,1],
+        ["Pečeni tofu sa sosom od limuna i kapara, uz pire od brokolija i kinou",2,2,0],
+        ["Falafel sa kus kusom, pečenom cveklom i tahini dipom",2,3,0],
+        ["Tortilja sa kajganom, musom od sira, salatom i začinjenim majonezom",2,0,0],
+        ["Kolač od jabuke i cimeta sa vanila kremom",2,1,0],
+        ["Sojini medaljoni sa sosom od senfa, uz pire od bundeve i orzo sa spanaćem",2,2,0],
+        ["Leblebija na kineski način sa brokolijem, paprikom i jasmin pirinčem",2,3,0],
+        ["Bejgl sa salatom od jaja, rukolom i krastavcem",2,0,0],
+        ["Posni čokoladni mafin sa kremom od kikiriki putera",2,1,1]
       ],
       "3": [
-        ["Posna pita od leblebijinog brašna sa šargarepom i blitvom",3,0,366,12,37,19],
-        ["Posni kolač od bundeve sa kremom od urmi",3,1,849,80,90,19],
-        ["Sojini medaljoni u sosu od jabuke i timijana",3,2,410,20,61,10],
-        ["Činija sa leblebijama u teriyaki sosu",3,3,365,20,55,7],
-        ["Kajgana od tofua sa pečenim krompirom",3,0,283,20,28,10],
-        ["Posni banana bread sa kakao kremom",3,1,817,81,85,17],
-        ["Kuglice od sočiva u sosu od karamelizovanog povrća",3,2,552,20,79,17],
-        ["Wok sa edamameom i pirinčanim nudlama",3,3,334,15,55,6],
-        ["Ovsena kaša sa bananom i kakaom na biljnom mleku",3,0,219,10,31,6],
-        ["Chia puding sa vanilom i šumskim voćem",3,1,807,83,67,23],
-        ["Falafel na pireu od šargarepe sa kinoom",3,2,444,17,59,15],
-        ["Tortilja sa pečenim leblebijama i biljnim cacikijem",3,3,534,19,82,14],
-        ["Doručak burito sa kajganom od tofua i avokadom",3,0,456,15,64,15],
-        ["Posni mafin od borovnice sa kokosovim kremom",3,1,838,81,79,22],
-        ["Sojini medaljoni u sosu od pečene paprike",3,2,325,19,37,11],
-        ["Kuglice od sočiva sa bulgurom i tahini dipom",3,3,362,18,53,9],
-        ["Sendvič na kiselom testu sa salatom od tofua i krastavcem",3,0,239,14,31,6],
-        ["Posni kolač od jabuke i cimeta",3,1,815,79,82,19]
-      ],
-      "posno": [
-        ["Posna pita od leblebijinog brašna sa šargarepom i blitvom",3,0,366,12,37,19],
-        ["Posni kolač od bundeve sa kremom od urmi",0,1,361,5,63,10],
-        ["Posni banana bread sa kakao kremom",3,1,817,81,85,17],
-        ["Posni mafin od borovnice sa kokosovim kremom",3,1,838,81,79,22],
-        ["Posni kolač od jabuke i cimeta",3,1,815,79,82,19],
-        ["Posni kolač od maka i limuna",3,1,839,81,77,23],
-        ["Posna kukuruzna pita sa tikvicom i krem od avokada",3,0,257,8,26,13],
-        ["Tortilja sa kuglicama od sočiva i posnim cezar dresingom",3,3,566,22,81,17],
-        ["Doručak burito sa avokadom, semenkama i posnim majonezom",3,0,459,10,63,19],
-        ["Posni kolač od šargarepe sa kremom od urmi",3,1,825,80,79,21],
-        ["Posni mafin od jabuke i cimeta",3,1,829,81,79,21],
-        ["Posna ovsena pita sa spanaćem i krem od avokada",3,0,308,11,34,14],
-        ["Posni brownie sa kremom od maline",0,1,337,5,50,13],
-        ["Posni brownie od bezglutenskog brašna sa kremom od maline",4,1,337,5,50,13],
-        ["Posni kolač od šljiva",3,1,819,80,82,19],
-        ["Posni čokoladni kolač sa kremom od višnje",0,1,336,5,52,12],
-        ["Posni čokoladni kolač od bezglutenskog brašna",4,1,336,5,52,12],
-        ["Posni mafin od banane i borovnice",3,1,828,81,81,20]
+        ["Ovsena kaša na bademovom mleku sa bananom, kikiriki puterom i biljnim proteinom",3,0,0],
+        ["Raw kolač sa višnjom i kakaom",3,1,1],
+        ["Kuglice od leblebije u sosu od sušenog paradajza, uz pire od karfiola i integralni pirinač",3,2,0],
+        ["Činija sa pečenim tofuom, batatom, crvenim kupusom i tahini dipom",3,3,0],
+        ["Posna proja sa tofu kajganom, pečenom paprikom i avokadom",3,0,1],
+        ["Posni mafin od šargarepe i ovsa sa kremom od indijskog oraha",3,1,1],
+        ["Sejtan sa sosom od zelenog bibera, uz pire od pečene šargarepe i bulgur",3,2,0],
+        ["Tortilja sa pasuljem, pečenom paprikom i salsom od kukuruza",3,3,0],
+        ["Posne ovsene palačinke sa kremom od kikiriki putera i bananom",3,0,1],
+        ["Raw kocka od šargarepe sa kremom od indijskog oraha",3,1,1],
+        ["Pečeni tofu sa sosom od limuna i kapara, uz pire od brokolija i kinou",3,2,0],
+        ["Falafel sa kus kusom, pečenom cveklom i tahini dipom",3,3,0],
+        ["Otvoreni sendvič sa tofu kajganom, kremom od avokada i pečenim paradajzom",3,0,0],
+        ["Posni kolač od jabuke i cimeta sa kremom od urmi",3,1,1],
+        ["Sojini medaljoni sa sosom od senfa, uz pire od bundeve i orzo sa spanaćem",3,2,0],
+        ["Leblebija na kineski način sa brokolijem, paprikom i jasmin pirinčem",3,3,0],
+        ["Bejgl sa posnim namazom od indijskog oraha, krastavcem i rukolom",3,0,0],
+        ["Posni čokoladni mafin sa kremom od kikiriki putera",3,1,1]
       ],
       "4": [
-        ["Ovsena pita (bezglutenski ovas) sa šargarepom i blitvom, mus od sira i ćureća šunka",4,0,500,37,42,20],
-        ["Posni kolač od bundeve sa kremom od urmi",4,1,361,5,63,10],
-        ["Svinjski file u sosu od jabuke i timijana",4,2,579,48,64,14],
-        ["Ćuretina u teriyaki sosu sa jasmin pirinčem",4,3,576,54,67,10],
-        ["Kajgana sa pilećom šunkom i bezglutenskim chia hlebom",4,0,545,41,40,25],
-        ["Banana bread od bezglutenskog brašna sa kakao kremom",4,1,328,6,58,8],
-        ["Juneći but sa sosom od karamelizovanog povrća",4,2,553,44,52,19],
-        ["Wok sa piletinom i pirinčanim nudlama",4,3,573,48,80,7],
-        ["Kaša od bezglutenskog ovsa sa bananom, kakaom i grčkim jogurtom",4,0,543,31,74,14],
-        ["Chia puding sa vanilom i šumskim voćem",4,1,318,8,40,14],
-        ["Brancin na pireu od šargarepe sa kinoom",4,2,529,41,53,17],
-        ["Tortilja sa tunom i caciki dipom",4,3,612,58,64,14],
-        ["Doručak burito u kukuruznoj tortilji sa salatom od jaja i ćurećom šunkom",4,0,537,35,64,16],
-        ["Mafin od borovnice od bezglutenskog brašna sa vanila kremom",4,1,349,6,52,13],
-        ["Pileći file u sosu od pečene paprike",4,2,536,53,44,17],
-        ["Juneće ćufte sa kinoom i tahini dipom",4,3,567,45,60,16],
-        ["Bezglutenski sendvič sa musom od lososa i kuvanim jajetom",4,0,571,38,67,17],
-        ["Kolač od jabuke i cimeta od bezglutenskog brašna",4,1,326,4,55,10]
+        ["Ovsena kaša na bademovom mleku sa bananom, kikiriki puterom i biljnim proteinom",4,0,1],
+        ["Raw kolač sa višnjom i kakaom",4,1,1],
+        ["Oslić sa sosom od limuna i peršuna, uz pire od krompira i pečenu šargarepu",4,2,1],
+        ["Činija sa tunom, jasmin pirinčem, krastavcem i susam dresingom",4,3,1],
+        ["Burito sa musom od lososa, paprikom i avokadom",4,0,1],
+        ["Posni mafin od šargarepe i ovsa sa kremom od indijskog oraha",4,1,1],
+        ["Kuglice od sočiva u sosu od pečene paprike, uz pire od karfiola i bulgur",4,2,1],
+        ["Wok sa gamborima, brokolijem i pirinčanim nudlama",4,3,1],
+        ["Posne ovsene palačinke sa kremom od kikiriki putera i bananom",4,0,1],
+        ["Raw kocka od šargarepe sa kremom od indijskog oraha",4,1,1],
+        ["Riblji paprikaš sa bukovačama i pireom od krompira",4,2,1],
+        ["Falafel sa kus kusom, pečenom cveklom i tahini dipom",4,3,1],
+        ["Otvoreni sendvič sa musom od tune, kremom od avokada i pečenim paradajzom",4,0,1],
+        ["Posni kolač od jabuke i cimeta sa kremom od urmi",4,1,1],
+        ["Orada sa salsom od paradajza i maslina, uz pire od celera i integralni pirinač",4,2,1],
+        ["Tortilja sa pečenim povrćem, humusom od pečene paprike i hrskavom leblebijom",4,3,1],
+        ["Bejgl sa posnim namazom od indijskog oraha, krastavcem i rukolom",4,0,1],
+        ["Posni čokoladni mafin sa kremom od kikiriki putera",4,1,1]
       ]
     };
   }
@@ -862,14 +840,14 @@ class Component extends DCLogic {
     // Bez usamljene reci u poslednjem redu: poslednje dve reci uvek zajedno
     const nb = s => String(s).replace(/ (\S+)$/, ' $1');
 
-    // Jelovnik (Nutribox jelovnik.json): 18 primera jela po filteru, makroi za paket od 2.000 kcal
+    // Jelovnik: 18 primera jela po filteru (tools/jelovnik_data.py); bez kcal i makroa po jelu
     if (!this._jel) this._jel = this.jelovnik();
     const J = this._jel;
-    const MENUS = ['Balance', 'Fish', 'Vegetarijanski', 'Vegan', 'Bez glutena'];
+    const MENUS = ['Balance', 'Fish', 'Vegetarijanski', 'Vegan', 'Posno'];
     const MEALS = ['DORUČAK', 'UŽINA', 'RUČAK', 'VEČERA'];
     const fmt = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
     const diet = st.diet || 'sve';
-    const dietDefs = [['sve', 'Sve'], ['0', 'Balance'], ['1', 'Fish'], ['2', 'Vegetarijanski'], ['3', 'Vegan'], ['posno', 'Posno'], ['4', 'Bez glutena']];
+    const dietDefs = [['sve', 'Sve'], ['0', 'Balance'], ['1', 'Fish'], ['2', 'Vegetarijanski'], ['3', 'Vegan'], ['4', 'Posno']];
     const filters = dietDefs.map(([id, label]) => {
       const on = id === diet;
       return {
@@ -879,18 +857,12 @@ class Component extends DCLogic {
         pick: () => this.setState({ diet: id })
       };
     });
-    const spIdx = { sve: 0, '0': 1, '1': 2, '2': 3, '3': 4, posno: 5, '4': 6 }[diet];
-    const meals = (J[diet] || []).map((c, i) => ({
-      sp: 'sp' + spIdx,
-      pos: (i % 6) * 20 + '% ' + Math.floor(i / 6) * 50 + '%',
-      alt: c[0],
+    const meals = (J[diet] || []).map(c => ({
       tag: MENUS[c[1]].toUpperCase() + ' · ' + MEALS[c[2]],
       name: nb(c[0]),
-      posno: /posn/i.test(c[0]),
-      kcal: fmt(c[3]) + ' kcal',
-      macros: c[4] + 'g proteina · ' + c[5] + 'g UH · ' + c[6] + 'g masti',
-      // uz užinu ide proteinski šejk (paket 2.000 kcal: Fish, Vegetarijanski i Vegan); makroi ga već uključuju
-      sejk: c[2] === 1 && [0, 1, 1, 1.5, 0][c[1]] > 0,
+      posno: c[3] === 1 && c[1] !== 4,
+      // Fish, Vegetarijanski i Vegan dobijaju uz užinu proteinski šejk
+      sejk: c[2] === 1 && c[1] >= 1 && c[1] <= 3,
       sejkTxt: c[1] === 3 ? '+ biljni proteinski šejk' : '+ proteinski šejk'
     }));
 

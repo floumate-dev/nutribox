@@ -22,6 +22,7 @@ contains the build output (passed to `snippets`). Prerendering uses headless Goo
 """
 import html
 import json
+import os
 import re
 import subprocess
 import sys
@@ -134,7 +135,6 @@ COMPONENTS = {
         'js_classes': [
             ("cls: open ? 'faq-item faq-open' : 'faq-item',", "cls: open ? 'nbx-faq-item nbx-faq-open' : 'nbx-faq-item',"),
             ("? 'w-hide' : ''", "? 'nbx-w-hide' : ''"),
-            ("sp: 'sp' + spIdx,", "sp: 'nbx-sp' + spIdx,"),
         ],
         'slots': [
             ('<a class="nbx-hide-sm" href="tel:0800001007"',
@@ -144,10 +144,7 @@ COMPONENTS = {
         ],
     },
     'Jelovnik': {
-        'js_classes': [
-            ("MEALS[r[2]], 'jl-po',", "MEALS[r[2]], 'nbx-jl-po',"),
-            ("const cls = 'jl-wk jl-s' + (mi * 3 + wk);", "const cls = 'nbx-jl-wk nbx-jl-s' + (mi * 3 + wk);"),
-        ],
+        'js_classes': [],
         'slots': [
             ('<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px">\n<a class="nbx-jl-back"',
              '<div class="nbx-jl-intro" style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px">\n'
@@ -302,6 +299,15 @@ def build_page(page, asset_base, blobs, runtime, index):
             singles = [s for s in singles if s[1] > 0]   # slices past the last root child are empty
         sizes = [len(embed_html(cfg['mode'], i, i, lang, h)) for i, (h, _) in enumerate(singles)]
         groups, cur = [], None
+        # NBX_SPLIT="landing=0-5,6-11,12-16": keep the live embed boundaries (fewer embeds to replace)
+        fixed = dict(x.split('=', 1) for x in os.environ.get('NBX_SPLIT', '').split(';') if x).get(page)
+        if fixed:
+            for g in fixed.split(','):
+                a, b = map(int, g.split('-'))
+                groups.append((a, b, sum(sizes[a:b + 1])))
+            if [x for g in groups for x in range(g[0], g[1] + 1)] != list(range(len(sizes))):
+                raise SystemExit(f'{page}: NBX_SPLIT must cover units 0-{len(sizes) - 1} in order')
+            sizes = []
         for i, s in enumerate(sizes):
             if s > EMBED_LIMIT:
                 raise SystemExit(f'{page} {lang}: unit {i} alone is {s} characters, over the Embed limit')
@@ -311,7 +317,8 @@ def build_page(page, asset_base, blobs, runtime, index):
                 if cur:
                     groups.append(cur)
                 cur = (i, i, s)
-        groups.append(cur)
+        if cur:
+            groups.append(cur)
         rendered = prerender(js, out / f'{page}.css', lang, cfg['mode'], [(a, b) for a, b, _ in groups])
         for k, ((a, b, _), (inner, _)) in enumerate(zip(groups, rendered), 1):
             h = embed_html(cfg['mode'], a, b, lang, inner)
@@ -324,7 +331,9 @@ def build_page(page, asset_base, blobs, runtime, index):
 
 def build(pages):
     index = json.loads((repo / 'assets/index.json').read_text())
-    asset_sha = git_head()
+    # NBX_ASSET_SHA keeps image links on the commit that is live (assets unchanged), so
+    # embeds that only show images stay byte-identical and need no change in Webflow.
+    asset_sha = os.environ.get('NBX_ASSET_SHA') or git_head()
     asset_base = CDN.format(sha=asset_sha) + 'assets/'
     runtime = (repo / 'preview' / 'dc-runtime.js').read_text()
     blobs = {k: v['file'] for k, v in index.items()}
