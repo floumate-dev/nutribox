@@ -20,6 +20,13 @@ body{margin:0}
 .jl-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
 .jl-card{display:flex;flex-direction:column;gap:14px;min-width:0}
 .jl-img{position:relative;flex:1 0 auto;width:100%;aspect-ratio:1/1;box-sizing:border-box;border-radius:20px;background-color:#e4efdc;padding:58px 20px 20px;display:flex;flex-direction:column;gap:8px}
+.jl-swbox{margin-top:auto;padding-top:6px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.jl-swb{display:inline-flex;align-items:center;gap:8px;min-height:40px;box-sizing:border-box;padding:8px 14px;border-radius:12px;border:1.5px solid #accb7d;background:#ffffff;font-family:inherit;font-size:14px;font-weight:600;line-height:1.2;color:#123c32;cursor:pointer;text-align:left;transition:box-shadow .15s ease}
+.jl-swb:hover{box-shadow:0 0 0 3px #dfeccf}
+.jl-swb:focus-visible{outline:3px solid #5e8f3d;outline-offset:2px}
+.jl-swi{flex:0 0 auto;width:18px;height:18px;background-color:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www%2Ew3%2Eorg/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 4L3 8l4 4'/%3E%3Cpath d='M3 8h14'/%3E%3Cpath d='M17 20l4-4-4-4'/%3E%3Cpath d='M21 16H7'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www%2Ew3%2Eorg/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 4L3 8l4 4'/%3E%3Cpath d='M3 8h14'/%3E%3Cpath d='M17 20l4-4-4-4'/%3E%3Cpath d='M21 16H7'/%3E%3C/svg%3E") center/contain no-repeat}
+.jl-was{font-size:14px;line-height:1.4;color:#3d4a41;text-wrap:pretty}
+.jl-app{font-size:13px;font-weight:600;line-height:1.3;color:#4d7a31}
 @media (max-width:960px){.jl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){
 .jl-row{grid-template-columns:1fr;gap:10px}
@@ -40,7 +47,7 @@ body{margin:0}
 <a class="jl-back" href="Main.dc.html" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 600; color: #4d7a31; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="M11 6l-6 6 6 6"></path></svg>Nazad na početnu</a>
 <div style="display: flex; flex-direction: column; gap: 14px; margin-top: -8px">
 <h1 style="margin: 0; font-size: clamp(28px, 4.4vw, 52px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 700; color: #123c32">{{ titleA }} <span class="jl-h1b" style="color: #5e8f3d">{{ titleB }}</span></h1>
-<p style="margin: 0; max-width: 760px; font-size: 18px; line-height: 1.55; color: #3d4a41; text-wrap: pretty">Izaberi meni i veličinu paketa. Svakog dana stižu četiri obroka, na tvoja&nbsp;vrata.<br><span style="font-weight: 600; color: #30563f">Ne sviđa ti se neko jelo? Doručak, ručak i večeru možeš da zameniš u Nutribox aplikaciji (vidi „Zamenska&nbsp;jela“).</span></p>
+<p style="margin: 0; max-width: 760px; font-size: 18px; line-height: 1.55; color: #3d4a41; text-wrap: pretty">Izaberi meni i veličinu paketa. Svakog dana stižu četiri obroka, na tvoja&nbsp;vrata.<br><span style="font-weight: 600; color: #30563f">Ne sviđa ti se neko jelo? Na kartici doručka, ručka ili večere klikni „Vidi zamenu“. Zamena se bira u Nutribox&nbsp;aplikaciji.</span></p>
 </div>
 <div class="jl-panel" style="display: flex; flex-direction: column; gap: 18px; box-sizing: border-box; padding: 24px 28px; border-radius: 22px; background: #ffffff; border: 1px solid #dfeccf">
 <div class="jl-row">
@@ -51,15 +58,6 @@ body{margin:0}
 </sc-for>
 </div>
 </div>
-<sc-if value="{{ swap }}" hint-placeholder-val="{{ false }}"><div style="display: flex; flex-direction: column; gap: 18px"><div style="height: 1px; background: #e3e8e2"></div>
-<div class="jl-row">
-<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.06em; color: #3d4a41">ZAMENE ZA</span>
-<div class="jl-opts" role="group" aria-label="Zamene za meni">
-<sc-for list="{{ swapTabs }}" as="s" hint-placeholder-count="5">
-<button type="button" class="jl-pick" aria-pressed="{{ s.on }}" onClick="{{ s.pick }}" style="min-height: 44px; padding: 9px 18px; border-radius: 12px; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer; white-space: nowrap; {{ s.style }}">{{ s.label }}</button>
-</sc-for>
-</div>
-</div></div></sc-if>
 <div style="height: 1px; background: #e3e8e2"></div>
 <div class="jl-row">
 <span style="font-size: 14px; font-weight: 700; letter-spacing: 0.06em; color: #3d4a41">PAKET</span>
@@ -88,7 +86,6 @@ body{margin:0}
 <!-- Nedelja po danima -->
 <section style="background: #ffffff; padding: clamp(36px, 5vw, 56px) 20px 8px">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(40px, 5vw, 56px)">
-<sc-if value="{{ swap }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; box-sizing: border-box; padding: 16px 20px; border-radius: 16px; background: #f0f6ec; border: 1px solid #dfeccf; font-size: 16px; line-height: 1.5; font-weight: 600; color: #123c32; text-wrap: pretty">Zamena jela je moguća samo u Nutribox aplikaciji. Ako želiš da menjaš jela, aplikacija je&nbsp;obavezna.</p></sc-if>
 <sc-for list="{{ days }}" as="d" hint-placeholder-count="7">
 <div style="display: flex; flex-direction: column; gap: 18px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 20px; padding-bottom: 14px; border-bottom: 1px solid #e3e8e2">
@@ -101,12 +98,12 @@ body{margin:0}
 <div class="jl-grid">
 <sc-for list="{{ d.meals }}" as="c" hint-placeholder-count="4">
 <article class="jl-card">
-<div class="jl-img">
+<div class="jl-img" style="{{ c.imgStyle }}">
 <sc-if value="{{ c.posno }}" hint-placeholder-val="{{ false }}"><span style="position: absolute; top: 12px; right: 12px; padding: 5px 10px; border-radius: 99px; background: #123c32; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #accb7d">POSNO</span></sc-if>
 <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: #30563f">{{ c.tag }}</span>
 <h3 class="jl-name" style="margin: 0; font-size: 18px; line-height: 1.3; font-weight: 700; color: #123c32; text-wrap: pretty">{{ c.name }}</h3>
 <sc-if value="{{ c.sejk }}" hint-placeholder-val="{{ false }}"><span style="margin-top: -2px; font-size: 14px; font-weight: 600; color: #30563f">{{ c.sejkTxt }}</span></sc-if>
-<sc-if value="{{ c.hasAlt }}" hint-placeholder-val="{{ false }}"><div style="margin-top: auto; padding-top: 12px; border-top: 1px solid rgba(18, 60, 50, 0.14); display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 600; line-height: 1.3; color: #4d7a31">Ne sviđa ti se? Zameni&nbsp;za:</span><span class="jl-alt" style="font-size: 15px; line-height: 1.35; font-weight: 500; color: #30563f; text-wrap: pretty">{{ c.alt }}</span></div></sc-if>
+<sc-if value="{{ c.hasAlt }}" hint-placeholder-val="{{ false }}"><div class="jl-swbox"><sc-if value="{{ c.flipped }}" hint-placeholder-val="{{ false }}"><span class="jl-was">Umesto: {{ c.orig }}</span><span class="jl-app">Bira se u Nutribox&nbsp;aplikaciji</span></sc-if><button type="button" class="jl-swb" aria-pressed="{{ c.flipOn }}" onClick="{{ c.flip }}"><span class="jl-swi" aria-hidden="true"></span>{{ c.flipLabel }}</button></div></sc-if>
 </div>
 </article>
 </sc-for>
@@ -271,8 +268,6 @@ class Component extends DCLogic {
     const hasNext = after <= 2;
 
     const mi = st.mi === undefined ? 0 : st.mi;
-    // Zamenska jela: poseban tab; prikazuje doručak, ručak i večeru izabranog menija sa zamenom (Vuksan, 03.12.2026)
-    const swap = !!st.zm;
     const isPosno = mi === 4;
     // Vegetarijanski i Vegan meni su dostupni do 2.000 kcal (Vuksan, 8.11.)
     const kcals = isPosno ? POSNO_KCAL : (mi === 2 || mi === 3 ? KCAL.slice(0, 3) : KCAL);
@@ -281,9 +276,7 @@ class Component extends DCLogic {
     const on = 'background: #123c32; color: #ffffff; border: 1.5px solid #123c32';
     const off = 'background: #ffffff; color: #123c32; border: 1.5px solid #accb7d';
 
-    const menuTabs = MENUS.map((label, i) => ({ label, on: !swap && i === mi ? 'true' : 'false', style: !swap && i === mi ? on : off, pick: () => this.setState({ mi: i, zm: false }) }));
-    menuTabs.push({ label: 'Zamenska jela', on: swap ? 'true' : 'false', style: swap ? on : off, pick: () => this.setState({ zm: true }) });
-    const swapTabs = MENUS.map((label, i) => ({ label, on: i === mi ? 'true' : 'false', style: i === mi ? on : off, pick: () => this.setState({ mi: i }) }));
+    const menuTabs = MENUS.map((label, i) => ({ label, on: i === mi ? 'true' : 'false', style: i === mi ? on : off, pick: () => this.setState({ mi: i }) }));
     const sizeOpts = kcals.map((k, i) => ({ label: fmt(k) + NB + 'kcal', on: i === sz ? 'true' : 'false', style: i === sz ? on : off, pick: () => this.setState({ sz: i }) }));
     const sizeNote = nb(fmt(kcals[sz]) + ' kcal dnevno' + (isPosno ? '.' : ': ' + PACK[sz] + '.') + (mi === 2 || mi === 3 ? ' ' + MENUS[mi] + ' meni je dostupan do 2.000 kcal.' : ''));
     const weekTabs = [0, 1, 2].map(w => ({
@@ -292,22 +285,30 @@ class Component extends DCLogic {
     }));
 
     // Jelovnik od 30.11.2026 nema kcal i makroe po jelu; dan ukupno = kcal izabranog paketa
+    // Dugme "Vidi zamenu" na kartici: kartica tada pokazuje zamensko jelo (Vuksan, predlog 2, 03.12.2026)
+    const fl = st.fl || {};
     const days = [];
     for (let dy = 0; dy < 7; dy++) {
       const di = wk * 7 + dy;
       const meals = J.m[mi][di].map((r, ml) => ({
-        tag: MEALS[ml], name: nb(r[0]), posno: r[1] === 1 && !isPosno,
+        ...(() => {
+          const k = mi + '-' + wk + '-' + dy + '-' + ml, f = !!(r[2] && fl[k]);
+          return { tag: MEALS[ml] + (f ? ' · ZAMENA' : ''), name: nb(f ? r[2] : r[0]), orig: nb(r[0]), posno: r[1] === 1 && !isPosno && !f,
+        flipped: f, flipOn: f ? 'true' : 'false', flipLabel: f ? 'Nazad na osnovno jelo' : 'Vidi zamenu',
+        imgStyle: f ? 'background-color: #ffffff; box-shadow: inset 0 0 0 1.5px #accb7d' : '',
+        flip: () => this.setState({ fl: Object.assign({}, fl, { [k]: !f }) }) };
+        })(),
         // Alternativa (izbor B) za doručak, ručak i večeru; užina je nema
-        hasAlt: swap && !!r[2], alt: r[2] ? nb(r[2]) : '',
+        hasAlt: !!r[2],
         // Fish, Vegetarijanski i Vegan dobijaju uz užinu proteinski šejk
         sejk: ml === 1 && mi >= 1 && mi <= 3,
         sejkTxt: mi === 3 ? '+ biljni proteinski' + NB + 'šejk' : '+ proteinski' + NB + 'šejk'
-      })).filter((c, ml) => !swap || ml !== 1);
-      days.push({ title: J.days[di][2], today: di === since, total: swap ? '' : 'Ukupno ' + fmt(kcals[sz]) + ' kcal', meals });
+      }));
+      days.push({ title: J.days[di][2], today: di === since, total: 'Ukupno ' + fmt(kcals[sz]) + ' kcal', meals });
     }
 
-    const titleA = swap ? (wk === nextWk && hasNext ? 'Zamenska jela za narednu nedelju' : 'Zamenska jela za nedelju') : (wk === nextWk && hasNext ? 'Meni za narednu nedelju' : 'Meni za nedelju');
-    return { titleA, titleB: nb(J.weeks[wk][1]), menuTabs, swap, swapTabs, sizeOpts, sizeNote, weekTabs, days };
+    const titleA = wk === nextWk && hasNext ? 'Meni za narednu nedelju' : 'Meni za nedelju';
+    return { titleA, titleB: nb(J.weeks[wk][1]), menuTabs, sizeOpts, sizeNote, weekTabs, days };
   }
 }
 </script>

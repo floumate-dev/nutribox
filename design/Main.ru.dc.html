@@ -20,6 +20,13 @@ a{color:#123c32}a:hover{color:#30563f}
 .btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(18,60,50,.18)}
 .pick{transition:box-shadow .15s ease, border-color .15s ease}
 .slider{scrollbar-width:thin}
+.m-swbox{margin-top:auto;padding-top:6px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.m-swb{display:inline-flex;align-items:center;gap:8px;min-height:40px;box-sizing:border-box;padding:8px 14px;border-radius:12px;border:1.5px solid #accb7d;background:#ffffff;font-family:inherit;font-size:14px;font-weight:600;line-height:1.2;color:#123c32;cursor:pointer;text-align:left;transition:box-shadow .15s ease}
+.m-swb:hover{box-shadow:0 0 0 3px #dfeccf}
+.m-swb:focus-visible{outline:3px solid #5e8f3d;outline-offset:2px}
+.m-swi{flex:0 0 auto;width:18px;height:18px;background-color:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www%2Ew3%2Eorg/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 4L3 8l4 4'/%3E%3Cpath d='M3 8h14'/%3E%3Cpath d='M17 20l4-4-4-4'/%3E%3Cpath d='M21 16H7'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www%2Ew3%2Eorg/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 4L3 8l4 4'/%3E%3Cpath d='M3 8h14'/%3E%3Cpath d='M17 20l4-4-4-4'/%3E%3Cpath d='M21 16H7'/%3E%3C/svg%3E") center/contain no-repeat}
+.m-was{font-size:14px;line-height:1.4;color:#3d4a41;text-wrap:pretty}
+.m-app{font-size:13px;font-weight:600;line-height:1.3;color:#4d7a31}
 #nbx-hero-food{position:relative;width:100%;aspect-ratio:590/516}
 #nbx-hero-food img{position:absolute;height:auto;max-width:none;filter:drop-shadow(8px 16px 18px rgba(18,60,50,.22));animation:nbxFadeInRight 1s ease both}
 #nbx-hero-food .k{left:52.85%;top:0;width:47.15%;z-index:1;transform:rotate(3deg);animation-delay:.3s}
@@ -266,7 +273,7 @@ a{color:#123c32}a:hover{color:#30563f}
 <section id="meni" style="background: #ffffff; padding: 0 20px clamp(64px, 8vw, 96px)">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 28px">
 <h2 style="margin: 0; max-width: 860px; text-align: center; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.12; letter-spacing: -0.025em; font-weight: 700; color: #123c32">112+ новых блюд каждую&nbsp;неделю. <span style="color: #5e8f3d">Вот так выглядит ваша&nbsp;неделя.</span></h2>
-<p style="margin: -10px 0 0; text-align: center; font-size: 16px; color: #3d4a41; text-wrap: balance">Примеры блюд из меню. Меню меняется каждую&nbsp;неделю.<br><span style="font-weight: 600; color: #30563f">Не нравится блюдо? Завтрак, обед и ужин можно заменить в приложении&nbsp;Nutribox.</span></p>
+<p style="margin: -10px 0 0; text-align: center; font-size: 16px; color: #3d4a41; text-wrap: balance">Примеры блюд из меню. Меню меняется каждую&nbsp;неделю.<br><span style="font-weight: 600; color: #30563f">Не нравится блюдо? Нажмите «Показать замену» на карточке завтрака, обеда или ужина. Замена выбирается в приложении&nbsp;Nutribox.</span></p>
 <div role="group" aria-label="Фильтр по типу питания" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px">
 <sc-for list="{{ filters }}" as="f" hint-placeholder-count="7">
 <button type="button" class="pick" aria-pressed="{{ f.on }}" onClick="{{ f.pick }}" style="min-height: 44px; padding: 9px 18px; border-radius: 12px; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer; {{ f.style }}">{{ f.label }}</button>
@@ -276,12 +283,12 @@ a{color:#123c32}a:hover{color:#30563f}
 <div class="slider" style="width: 100%; display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 2px 12px; box-sizing: border-box">
 <sc-for list="{{ meals }}" as="m" hint-placeholder-count="5">
 <article style="flex: 0 0 250px; min-width: 250px; scroll-snap-align: start; display: flex; flex-direction: column">
-<div style="position: relative; flex: 1 0 auto; width: 100%; aspect-ratio: 1 / 1; box-sizing: border-box; border-radius: 20px; background: #e4efdc; padding: 58px 20px 20px; display: flex; flex-direction: column; gap: 8px">
+<div style="position: relative; flex: 1 0 auto; width: 100%; aspect-ratio: 1 / 1; box-sizing: border-box; border-radius: 20px; background: #e4efdc; padding: 58px 20px 20px; display: flex; flex-direction: column; gap: 8px; {{ m.imgStyle }}">
 <sc-if value="{{ m.posno }}" hint-placeholder-val="{{ false }}"><span style="position: absolute; top: 12px; right: 12px; padding: 5px 10px; border-radius: 99px; background: #123c32; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #accb7d">ПОСТНОЕ</span></sc-if>
 <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: #30563f">{{ m.tag }}</span>
 <h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 700; color: #123c32">{{ m.name }}</h3>
 <sc-if value="{{ m.sejk }}" hint-placeholder-val="{{ false }}"><span style="margin-top: -2px; font-size: 13px; font-weight: 600; color: #30563f">{{ m.sejkTxt }}</span></sc-if>
-<sc-if value="{{ m.hasAlt }}" hint-placeholder-val="{{ false }}"><div style="margin-top: auto; padding-top: 12px; border-top: 1px solid rgba(18, 60, 50, 0.14); display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; font-weight: 600; line-height: 1.3; color: #4d7a31">Не нравится? Замените&nbsp;на:</span><span style="font-size: 15px; line-height: 1.35; font-weight: 500; color: #30563f; text-wrap: pretty">{{ m.alt }}</span></div></sc-if>
+<sc-if value="{{ m.hasAlt }}" hint-placeholder-val="{{ false }}"><div class="m-swbox"><sc-if value="{{ m.flipped }}" hint-placeholder-val="{{ false }}"><span class="m-was">Вместо: {{ m.orig }}</span><span class="m-app">Выбирается в приложении&nbsp;Nutribox</span></sc-if><button type="button" class="m-swb" aria-pressed="{{ m.flipOn }}" onClick="{{ m.flip }}"><span class="m-swi" aria-hidden="true"></span>{{ m.flipLabel }}</button></div></sc-if>
 </div>
 </article>
 </sc-for>
@@ -858,16 +865,23 @@ class Component extends DCLogic {
         pick: () => this.setState({ diet: id })
       };
     });
-    const meals = (J[diet] || []).map(c => ({
-      tag: MENUS[c[1]].toUpperCase() + ' · ' + MEALS[c[2]],
-      name: nb(c[0]),
+    // Dugme "Vidi zamenu" na kartici: kartica tada pokazuje zamensko jelo (Vuksan, predlog 2, 03.12.2026)
+    const fl = st.fl || {};
+    const meals = (J[diet] || []).map((c, i) => {
+      const k = diet + '-' + i, f = !!(c[4] && fl[k]);
+      return {
+      tag: MENUS[c[1]].toUpperCase() + ' · ' + MEALS[c[2]] + (f ? ' · ЗАМЕНА' : ''),
+      name: nb(f ? c[4] : c[0]), orig: nb(c[0]),
       // Alternativa (izbor B); užina je nema
-      hasAlt: !!c[4], alt: c[4] ? nb(c[4]) : '',
-      posno: c[3] === 1 && c[1] !== 4,
+      hasAlt: !!c[4], flipped: f, flipOn: f ? 'true' : 'false', flipLabel: f ? 'Вернуть основное блюдо' : 'Показать замену',
+        imgStyle: f ? 'background-color: #ffffff; box-shadow: inset 0 0 0 1.5px #accb7d' : '',
+        flip: () => this.setState({ fl: Object.assign({}, fl, { [k]: !f }) }),
+      posno: c[3] === 1 && c[1] !== 4 && !f,
       // Fish, Vegetarijanski i Vegan dobijaju uz užinu proteinski šejk
       sejk: c[2] === 1 && c[1] >= 1 && c[1] <= 3,
       sejkTxt: c[1] === 3 ? '+ растительный протеиновый\u00a0коктейль' : '+ протеиновый\u00a0коктейль'
-    }));
+      };
+    });
 
     const planDefs = [
       { id: '5', days: '5 дней', price: '3\u00a0480\u00a0RSD', per: 'в день · 870\u00a0RSD за приём пищи', total: 'Итого 17\u00a0400\u00a0RSD', sum: '17\u00a0400\u00a0RSD', badge: 'ДЛЯ ЗНАКОМСТВА', featured: false },
