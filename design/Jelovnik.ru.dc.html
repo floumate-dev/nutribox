@@ -40,7 +40,7 @@ body{margin:0}
 <a class="jl-back" href="Main.dc.html" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 600; color: #4d7a31; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="M11 6l-6 6 6 6"></path></svg>Назад на главную</a>
 <div style="display: flex; flex-direction: column; gap: 14px; margin-top: -8px">
 <h1 style="margin: 0; font-size: clamp(28px, 4.4vw, 52px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 700; color: #123c32">{{ titleA }} <span class="jl-h1b" style="color: #5e8f3d">{{ titleB }}</span></h1>
-<p style="margin: 0; max-width: 760px; font-size: 18px; line-height: 1.55; color: #3d4a41; text-wrap: pretty">Выберите меню и размер пакета. Каждый день к вашей двери приезжают четыре приёма&nbsp;пищи.<br><span style="font-weight: 600; color: #30563f">Не нравится блюдо? Для каждого завтрака, обеда и ужина есть блюдо на&nbsp;замену.</span></p>
+<p style="margin: 0; max-width: 760px; font-size: 18px; line-height: 1.55; color: #3d4a41; text-wrap: pretty">Выберите меню и размер пакета. Каждый день к вашей двери приезжают четыре приёма&nbsp;пищи.<br><span style="font-weight: 600; color: #30563f">Не нравится блюдо? Завтрак, обед и ужин можно заменить в приложении Nutribox (см. «Замены&nbsp;блюд»).</span></p>
 </div>
 <div class="jl-panel" style="display: flex; flex-direction: column; gap: 18px; box-sizing: border-box; padding: 24px 28px; border-radius: 22px; background: #ffffff; border: 1px solid #dfeccf">
 <div class="jl-row">
@@ -51,6 +51,15 @@ body{margin:0}
 </sc-for>
 </div>
 </div>
+<sc-if value="{{ swap }}" hint-placeholder-val="{{ false }}"><div style="display: flex; flex-direction: column; gap: 18px"><div style="height: 1px; background: #e3e8e2"></div>
+<div class="jl-row">
+<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.06em; color: #3d4a41">ЗАМЕНЫ ДЛЯ</span>
+<div class="jl-opts" role="group" aria-label="Замены для меню">
+<sc-for list="{{ swapTabs }}" as="s" hint-placeholder-count="5">
+<button type="button" class="jl-pick" aria-pressed="{{ s.on }}" onClick="{{ s.pick }}" style="min-height: 44px; padding: 9px 18px; border-radius: 12px; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer; white-space: nowrap; {{ s.style }}">{{ s.label }}</button>
+</sc-for>
+</div>
+</div></div></sc-if>
 <div style="height: 1px; background: #e3e8e2"></div>
 <div class="jl-row">
 <span style="font-size: 14px; font-weight: 700; letter-spacing: 0.06em; color: #3d4a41">ПАКЕТ</span>
@@ -79,6 +88,7 @@ body{margin:0}
 <!-- Nedelja po danima -->
 <section style="background: #ffffff; padding: clamp(36px, 5vw, 56px) 20px 8px">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(40px, 5vw, 56px)">
+<sc-if value="{{ swap }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; box-sizing: border-box; padding: 16px 20px; border-radius: 16px; background: #f0f6ec; border: 1px solid #dfeccf; font-size: 16px; line-height: 1.5; font-weight: 600; color: #123c32; text-wrap: pretty">Заменить блюдо можно только в приложении Nutribox. Чтобы менять блюда, приложение&nbsp;обязательно.</p></sc-if>
 <sc-for list="{{ days }}" as="d" hint-placeholder-count="7">
 <div style="display: flex; flex-direction: column; gap: 18px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 20px; padding-bottom: 14px; border-bottom: 1px solid #e3e8e2">
@@ -261,6 +271,8 @@ class Component extends DCLogic {
     const hasNext = after <= 2;
 
     const mi = st.mi === undefined ? 0 : st.mi;
+    // Zamenska jela: poseban tab; prikazuje doručak, ručak i večeru izabranog menija sa zamenom (Vuksan, 03.12.2026)
+    const swap = !!st.zm;
     const isPosno = mi === 4;
     // Vegetarijanski i Vegan meni su dostupni do 2.000 kcal (Vuksan, 8.11.)
     const kcals = isPosno ? POSNO_KCAL : (mi === 2 || mi === 3 ? KCAL.slice(0, 3) : KCAL);
@@ -269,7 +281,9 @@ class Component extends DCLogic {
     const on = 'background: #123c32; color: #ffffff; border: 1.5px solid #123c32';
     const off = 'background: #ffffff; color: #123c32; border: 1.5px solid #accb7d';
 
-    const menuTabs = MENUS.map((label, i) => ({ label, on: i === mi ? 'true' : 'false', style: i === mi ? on : off, pick: () => this.setState({ mi: i }) }));
+    const menuTabs = MENUS.map((label, i) => ({ label, on: !swap && i === mi ? 'true' : 'false', style: !swap && i === mi ? on : off, pick: () => this.setState({ mi: i, zm: false }) }));
+    menuTabs.push({ label: 'Замены блюд', on: swap ? 'true' : 'false', style: swap ? on : off, pick: () => this.setState({ zm: true }) });
+    const swapTabs = MENUS.map((label, i) => ({ label, on: i === mi ? 'true' : 'false', style: i === mi ? on : off, pick: () => this.setState({ mi: i }) }));
     const sizeOpts = kcals.map((k, i) => ({ label: fmt(k) + NB + 'ккал', on: i === sz ? 'true' : 'false', style: i === sz ? on : off, pick: () => this.setState({ sz: i }) }));
     const sizeNote = nb(fmt(kcals[sz]) + NB + 'ккал в день' + (isPosno ? '.' : ': ' + PACK[sz] + '.') + (mi === 2 || mi === 3 ? ' ' + (mi === 2 ? 'Вегетарианское' : 'Веганское') + ' меню доступно до 2' + NB + '000' + NB + 'ккал.' : ''));
     const weekTabs = [0, 1, 2].map(w => ({
@@ -284,16 +298,16 @@ class Component extends DCLogic {
       const meals = J.m[mi][di].map((r, ml) => ({
         tag: MEALS[ml], name: nb(r[0]), posno: r[1] === 1 && !isPosno,
         // Alternativa (izbor B) za doručak, ručak i večeru; užina je nema
-        hasAlt: !!r[2], alt: r[2] ? nb(r[2]) : '',
+        hasAlt: swap && !!r[2], alt: r[2] ? nb(r[2]) : '',
         // Fish, Vegetarijanski i Vegan dobijaju uz užinu proteinski šejk
         sejk: ml === 1 && mi >= 1 && mi <= 3,
         sejkTxt: mi === 3 ? '+ растительный протеиновый' + NB + 'коктейль' : '+ протеиновый' + NB + 'коктейль'
-      }));
-      days.push({ title: J.days[di][2], today: di === since, total: 'Итого ' + fmt(kcals[sz]) + NB + 'ккал', meals });
+      })).filter((c, ml) => !swap || ml !== 1);
+      days.push({ title: J.days[di][2], today: di === since, total: swap ? '' : 'Итого ' + fmt(kcals[sz]) + NB + 'ккал', meals });
     }
 
-    const titleA = wk === nextWk && hasNext ? 'Меню на следующую неделю' : 'Меню на неделю';
-    return { titleA, titleB: nb(J.weeks[wk][1]), menuTabs, sizeOpts, sizeNote, weekTabs, days };
+    const titleA = swap ? (wk === nextWk && hasNext ? 'Замены блюд на следующую неделю' : 'Замены блюд на неделю') : (wk === nextWk && hasNext ? 'Меню на следующую неделю' : 'Меню на неделю');
+    return { titleA, titleB: nb(J.weeks[wk][1]), menuTabs, swap, swapTabs, sizeOpts, sizeNote, weekTabs, days };
   }
 }
 </script>
