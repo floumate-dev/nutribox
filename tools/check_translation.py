@@ -68,7 +68,7 @@ const code = require('fs').readFileSync(0, 'utf8');
 class DCLogic { constructor(p) { this.props = p || {}; this.state = {}; } setState() {} }
 const C = new Function('DCLogic', code + '\n;return Component;')(DCLogic);
 for (const part of [0, 16]) {
-  const c = new C({ partFrom: 0, partTo: 16 });
+  const c = new C({ partFrom: 0, partTo: 17 });
   const v = c.renderVals();
   process.stdout.write(Object.keys(v).sort().join(',') + '\n');
 }

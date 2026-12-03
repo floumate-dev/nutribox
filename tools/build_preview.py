@@ -48,6 +48,6 @@ def page(fname, title, root, comps, props):
     (out / fname).write_text(html)
 
 
-page('index.html', 'Nutribox: prodajna stranica (preview)', 'Main', ['Main'], {'partFrom': 0, 'partTo': 16})
+page('index.html', 'Nutribox: prodajna stranica (preview)', 'Main', ['Main'], {'partFrom': 0, 'partTo': 17})
 page('jelovnik.html', 'Nutribox: jelovnik (preview)', 'Jelovnik', ['Jelovnik', 'Main'], {})
 print('preview built')

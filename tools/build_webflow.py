@@ -154,7 +154,7 @@ COMPONENTS = {
 }
 
 PAGES = {
-    'landing': {'root': 'Main', 'components': ['Main'], 'mode': 'parts', 'count': 17},
+    'landing': {'root': 'Main', 'components': ['Main'], 'mode': 'parts', 'count': 18},
     'jelovnik': {'root': 'Jelovnik', 'components': ['Jelovnik', 'Main'], 'mode': 'slices', 'count': 12},
 }
 
@@ -299,7 +299,7 @@ def build_page(page, asset_base, blobs, runtime, index):
             singles = [s for s in singles if s[1] > 0]   # slices past the last root child are empty
         sizes = [len(embed_html(cfg['mode'], i, i, lang, h)) for i, (h, _) in enumerate(singles)]
         groups, cur = [], None
-        # NBX_SPLIT="landing=0-5,6-11,12-16": keep the live embed boundaries (fewer embeds to replace)
+        # NBX_SPLIT="landing=0-5,6-11,12-17": keep the live embed boundaries (fewer embeds to replace)
         fixed = dict(x.split('=', 1) for x in os.environ.get('NBX_SPLIT', '').split(';') if x).get(page)
         if fixed:
             for g in fixed.split(','):
