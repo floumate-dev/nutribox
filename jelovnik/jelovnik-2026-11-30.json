@@ -1,6 +1,6 @@
 {
  "period": "2026-11-30/2026-12-20",
- "izvor": "Nutribox_jelovnik_30.11-20.12.2026.pdf (Vuksan Vasić, 27.11.2026); bez kcal i makroa po jelu",
+ "izvor": "Nutribox_jelovnik_30.11-20.12.2026_2.pdf i Nutribox_osnovno_i_alternativa_30.11-20.12.2026_3.pdf (Vuksan Vasić, 03.12.2026); bez kcal i makroa po jelu",
  "datumi": [
   "2026-11-30",
   "2026-12-01",
@@ -47,379 +47,463 @@
    [
     {
      "jelo": "Kukuruzna pita sa musom od jaja i salatom",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni sendvič sa ćurećom šunkom, sirom i paradajzom"
     },
     {
      "jelo": "Chia puding sa kokosom i kakaom",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
      "jelo": "Svinjski gulaš",
-     "posno": false
+     "posno": false,
+     "alt": "Juneća pljeskavica sa pečenim krompirom i kupus salatom"
     },
     {
      "jelo": "Piletina na mediteranskom kus kusu sa čimičurijem",
-     "posno": false
+     "posno": false,
+     "alt": "Tuna sa pirinčem i grilovanim povrćem"
     }
    ],
    [
     {
      "jelo": "Wrap sa musom od jaja i salatom",
-     "posno": false
+     "posno": false,
+     "alt": "Proja sa sirom i jogurtom"
     },
     {
      "jelo": "Ovsena kaša sa kikiriki puterom i kokosom",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
      "jelo": "Juneće ćufte na pireu od tikvice i praziluka sa heljdom",
-     "posno": false
+     "posno": false,
+     "alt": "Pileći file u sosu od paradajza sa pireom od krompira"
     },
     {
      "jelo": "Lak kare na basmati pirinču sa povrćem u soja sosu",
-     "posno": false
+     "posno": false,
+     "alt": "Ćureći file sa pečenim krompirom i salatom"
     }
    ],
    [
     {
      "jelo": "Ovsena kaša sa jabukom, cimetom i orasima, uz grčki jogurt",
-     "posno": false
+     "posno": false,
+     "alt": "Kajgana sa sirom i paradajzom, uz integralni hleb"
     },
     {
      "jelo": "Raw kocka od šargarepe sa kremom od indijskog oraha",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
-     "jelo": "Brancin sa sosom od limuna i kapara, uz pire od brokolija i kinou",
-     "posno": false
+     "jelo": "Losos sa sosom od limuna, uz pire od brokolija i pirinač sa povrćem",
+     "posno": false,
+     "alt": "Pileći file sa kus kusom i grilovanim povrćem"
     },
     {
-     "jelo": "Falafel sa kus kusom, pečenom cveklom i tahini dipom",
-     "posno": false
+     "jelo": "Juneća pljeskavica sa pečenim krompirom, šopskom salatom i ajvarom",
+     "posno": false,
+     "alt": "Svinjski vrat u lepinji sa salatom i ajvarom"
     }
    ],
    [
     {
-     "jelo": "Tortilja sa kajganom, ćurećom šunkom, salatom i začinjenim majonezom",
-     "posno": false
+     "jelo": "Tortilja sa kajganom, musom od sira, salatom i začinjenim majonezom",
+     "posno": false,
+     "alt": "Sendvič od integralnog hleba sa pilećom šunkom, sirom i povrćem"
     },
     {
      "jelo": "Kolač od jabuke i cimeta sa vanila kremom",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
-     "jelo": "Svinjski file sa sosom od senfa i meda, uz pire od bundeve i orzo sa spanaćem",
-     "posno": false
+     "jelo": "Pileći file sa sosom od senfa, uz pire od krompira i pečenu šargarepu",
+     "posno": false,
+     "alt": "Juneće ćufte sa pečenim krompirom i salatom"
     },
     {
-     "jelo": "Junetina na kineski način sa brokolijem, paprikom i jasmin pirinčem",
-     "posno": false
+     "jelo": "Krmenadla na kineski način sa povrćem i pirinčem",
+     "posno": false,
+     "alt": "Tuna sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Bejgl sa musom od lososa, kuvanim jajetom i rukolom",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa namazom od tune, paradajzom i krastavcem"
     },
     {
      "jelo": "Posni čokoladni mafin sa kremom od kikiriki putera",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
-     "jelo": "Orada sa zelenim sosom od začinskog bilja, uz pire od krompira i pečenu šargarepu",
-     "posno": false
+     "jelo": "Brancin sa sosom od belog luka i peršuna, uz pire od krompira i blitvu",
+     "posno": false,
+     "alt": "Oslić sa blitvom i krompirom"
     },
     {
-     "jelo": "Halumi sa bulgurom, pečenom bundevom, narom i jogurt dipom od mente",
-     "posno": false
+     "jelo": "Ćuretina sa pirinčem, grilovanim povrćem i jogurt dipom",
+     "posno": false,
+     "alt": "Pileći file sa kus kusom i salatom"
     }
    ],
    [
     {
-     "jelo": "Ovsena pita sa tikvicama i šargarepom, mus od sira i pileća šunka",
-     "posno": false
+     "jelo": "Ovsena pita sa tikvicama i šargarepom, mus od sira i svinjska šunka",
+     "posno": false,
+     "alt": "Kuvana jaja sa sirom, paradajzom i integralnim hlebom"
     },
     {
      "jelo": "Raw brownie sa orasima i kremom od maline",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
-     "jelo": "Ćureći medaljoni sa sosom od šumskih pečuraka, uz pire od batata i basmati pirinač",
-     "posno": false
+     "jelo": "Juneći gulaš sa pireom od krompira",
+     "posno": false,
+     "alt": "Svinjski gulaš sa pirinčem"
     },
     {
-     "jelo": "Heljdine nudle sa svinjetinom, kineskim kupusom i susamom",
-     "posno": false
+     "jelo": "Tortilja sa piletinom, pečenom paprikom, salatom i ajvarom",
+     "posno": false,
+     "alt": "Losos sa pirinčem i grilovanim povrćem"
     }
    ],
    [
     {
      "jelo": "Fritata sa batatom i brokolijem, uz ćureću šunku i zelenu salatu",
-     "posno": false
+     "posno": false,
+     "alt": "Omlet sa sirom i svinjskom šunkom, uz salatu i integralni hleb"
     },
     {
      "jelo": "Posni mafin od banane i ovsa sa kakao kremom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
-     "jelo": "Juneći stroganov sa pireom od krompira",
-     "posno": false
+     "jelo": "Krmenadla sa sosom od pečuraka, uz pire od celera i pirinač",
+     "posno": false,
+     "alt": "Juneće ćufte sa pirinčem i grilovanim povrćem"
     },
     {
-     "jelo": "Piletina sa limunom i origanom, kinoa sa povrćem i caciki",
-     "posno": false
+     "jelo": "Ćuretina sa limunom i origanom, pečeni krompir i caciki",
+     "posno": false,
+     "alt": "Pileći file sa kus kusom i caciki"
     }
    ],
    [
     {
      "jelo": "Kajgana sa musom od sira, spanaćem i hlebom od kiselog testa",
-     "posno": false
+     "posno": false,
+     "alt": "Sendvič od integralnog hleba sa ćurećom šunkom, sirom i povrćem"
     },
     {
      "jelo": "Raw kocka od kakaa i lešnika",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
-     "jelo": "Svinjska krmenadla sa demiglas sosom, uz pire od krompira i pečenu šargarepu",
-     "posno": false
+     "jelo": "Juneći ramstek sa sosom od zelenog bibera, uz pire od krompira",
+     "posno": false,
+     "alt": "Pileći file sa grilovanim povrćem i pečenim krompirom"
     },
     {
-     "jelo": "Tortilja sa junetinom na meksički način, kukuruzom i salsom od paradajza",
-     "posno": false
+     "jelo": "Losos sa pirinčem, grilovanim povrćem i tartar sosom",
+     "posno": false,
+     "alt": "Svinjski vrat sa kus kusom i salatom"
     }
    ],
    [
     {
      "jelo": "Tramezzino sa salatom od jaja, krastavcem i svinjskom šunkom",
-     "posno": false
+     "posno": false,
+     "alt": "Proja sa sirom i jogurtom"
     },
     {
      "jelo": "Ovseni kolač sa jabukom i kremom od vanile",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
      "jelo": "Ćureći paprikaš sa pireom od krompira",
-     "posno": false
+     "posno": false,
+     "alt": "Juneće ćufte sa pirinčem i salatom"
     },
     {
-     "jelo": "Piletina na marokanski način sa kus kusom, pečenom šargarepom i jogurt dipom sa mentom",
-     "posno": false
+     "jelo": "Tortilja sa svinjskim vratom, salatom od kupusa i jogurt dipom",
+     "posno": false,
+     "alt": "Tuna sa pirinčem i kupus salatom"
     }
    ],
    [
     {
      "jelo": "Kukuruzna pita sa prazilukom, mus od lososa i kuvano jaje",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa namazom od tune, paradajzom i krastavcem"
     },
     {
      "jelo": "Posni chia puding sa kakaom i višnjom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
-     "jelo": "Losos sa sosom od pomorandže, uz pire od celera i jasmin pirinač",
-     "posno": false
+     "jelo": "Tuna stejk sa sosom od limuna, uz pire od karfiola i pirinač sa povrćem",
+     "posno": false,
+     "alt": "Pileći file sa pečenim krompirom i salatom"
     },
     {
-     "jelo": "Činija sa hrskavom leblebijom, bulgurom, pečenim povrćem i tahini dipom",
-     "posno": false
+     "jelo": "Integralne špagete bolonjeze",
+     "posno": false,
+     "alt": "Svinjski vrat u lepinji sa salatom"
+    }
+   ],
+   [
+    {
+     "jelo": "Engleski mafin sa kajganom, ćurećom šunkom i rukolom",
+     "posno": false,
+     "alt": "Integralni hleb sa mladim sirom, ajvarom i povrćem"
+    },
+    {
+     "jelo": "Banana bread sa kremom od lešnika i kakaa",
+     "posno": true,
+     "alt": null
+    },
+    {
+     "jelo": "Krmenadla sa demiglas sosom, uz pire od krompira i boraniju",
+     "posno": false,
+     "alt": "Juneće ćufte sa pirinčem i boranijom"
+    },
+    {
+     "jelo": "Piletina sa mediteranskim kus kusom, grilovanim povrćem i caciki",
+     "posno": false,
+     "alt": "Losos sa pirinčem i caciki"
     }
    ],
    [
     {
      "jelo": "Ovsena kaša sa bananom, kikiriki puterom i grčkim jogurtom",
-     "posno": false
-    },
-    {
-     "jelo": "Banana bread sa kremom od lešnika i kakaa",
-     "posno": true
-    },
-    {
-     "jelo": "Pileći file u sosu od paradajza i bosiljka, uz pire od karfiola i orzo",
-     "posno": false
-    },
-    {
-     "jelo": "Svinjetina na kineski način sa pirinčanim nudlama, paprikom i susamom",
-     "posno": false
-    }
-   ],
-   [
-    {
-     "jelo": "Fritata sa krompirom i tikvicama, mus od lososa i zelena salata",
-     "posno": false
+     "posno": false,
+     "alt": "Kajgana sa sirom i paradajzom, uz integralni hleb"
     },
     {
      "jelo": "Posni brownie od urmi sa kremom od kokosa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
-     "jelo": "Pastrmka sa sosom od limuna, uz pire od batata i integralni pirinač",
-     "posno": false
+     "jelo": "Orada sa sosom od belog vina, uz pire od brokolija i integralni pirinač",
+     "posno": false,
+     "alt": "Losos sa kus kusom i grilovanim povrćem"
     },
     {
-     "jelo": "Oslić u začinskom bilju sa kinoom, pečenim povrćem i salsom od paradajza",
-     "posno": false
+     "jelo": "Činija sa ćuretinom, pečenim krompirom, zelenom salatom i jogurt dipom",
+     "posno": false,
+     "alt": "Tortilja sa svinjskim vratom i salatom"
     }
    ],
    [
     {
      "jelo": "Bejgl sa salatom od jaja, ćurećom šunkom i krastavcem",
-     "posno": false
+     "posno": false,
+     "alt": "Omlet sa sirom i paprikom, uz integralni hleb"
     },
     {
      "jelo": "Posni mafin od kakaa i višnje sa kremom od kokosa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
-     "jelo": "Juneći gulaš sa pireom od krompira",
-     "posno": false
+     "jelo": "Juneći gulaš sa pireom od krompira i celera",
+     "posno": false,
+     "alt": "Svinjski gulaš sa pirinčem"
     },
     {
      "jelo": "Tortilja sa pilećim girosom, krastavcem i caciki dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Tuna sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Tortilja sa salatom od jaja, pilećom šunkom i zelenom salatom",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa mladim sirom, paradajzom i jogurtom"
     },
     {
      "jelo": "Kolač od bundeve i cimeta sa kremom od urmi",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
-     "jelo": "Ćureći file sa sosom od majkine dušice i limuna, uz pire od bundeve i bulgur",
-     "posno": false
+     "jelo": "Svinjski vrat sa demiglas sosom, uz pire od celera i pirinač",
+     "posno": false,
+     "alt": "Juneće ćufte sa pirinčem i boranijom"
     },
     {
-     "jelo": "Činija sa svinjskim filetom, basmati pirinčem, brokolijem i dipom od senfa i meda",
-     "posno": false
+     "jelo": "Ćuretina sa pečenim krompirom, brokolijem i dipom od senfa",
+     "posno": false,
+     "alt": "Losos sa kus kusom i brokolijem"
     }
    ],
    [
     {
      "jelo": "Ovsena pita sa brokolijem, mus od sira i ćureća šunka",
-     "posno": false
+     "posno": false,
+     "alt": "Omlet sa brokolijem i svinjskom šunkom, uz integralni hleb"
     },
     {
      "jelo": "Raw čizkejk od indijskog oraha sa borovnicama",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
-     "jelo": "Junetina u sosu od šumskih pečuraka, uz pire od celera i pečeni krompir",
-     "posno": false
+     "jelo": "Juneći ramstek sa demiglas sosom, uz pire od celera i pečeni krompir",
+     "posno": false,
+     "alt": "Pileći file sa grilovanim povrćem i pečenim krompirom"
     },
     {
-     "jelo": "Pirinčane nudle sa piletinom, šargarepom i kikiriki sosom",
-     "posno": false
+     "jelo": "Tuna stejk sa pirinčem, grilovanim povrćem i dipom od limuna",
+     "posno": false,
+     "alt": "Svinjski vrat sa kus kusom i salatom"
     }
    ],
    [
     {
      "jelo": "Ovsena kaša sa kakaom, malinom i grčkim jogurtom",
-     "posno": false
+     "posno": false,
+     "alt": "Kajgana sa sirom i paradajzom, uz integralni hleb"
     },
     {
      "jelo": "Kolač od višnje i ovsa sa vanila kremom",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
-     "jelo": "Svinjski file sa sosom od suvih šljiva, uz pire od batata i kinou",
-     "posno": false
+     "jelo": "Ćureći file sa sosom od pečene paprike, uz pire od krompira",
+     "posno": false,
+     "alt": "Losos sa pirinčem i salatom"
     },
     {
-     "jelo": "Tortilja sa ćuretinom, pečenom paprikom i jogurt dipom sa vlašcem",
-     "posno": false
+     "jelo": "Tortilja sa svinjskim vratom, paradajzom, salatom i ajvarom",
+     "posno": false,
+     "alt": "Juneća pljeskavica sa pirinčem, salatom i ajvarom"
     }
    ],
    [
     {
-     "jelo": "Kajgana sa pečurkama, pilećom šunkom i hlebom od kiselog testa",
-     "posno": false
+     "jelo": "Otvoreni sendvič sa paštetom od tune, rukolom i kuvanim jajetom",
+     "posno": false,
+     "alt": "Proja sa sirom i jogurtom"
     },
     {
      "jelo": "Posni kolač od maka i limuna sa kremom od indijskog oraha",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Losos sa sosom od mirođije, uz pire od brokolija i pečeni krompir",
-     "posno": false
+     "posno": false,
+     "alt": "Pileći file sa kus kusom i grilovanim povrćem"
     },
     {
-     "jelo": "Pljeskavice od sočiva i povrća sa kinoom i dipom od pečene paprike",
-     "posno": false
+     "jelo": "Juneće ćufte sa pirinčem, grilovanim povrćem i jogurt dipom",
+     "posno": false,
+     "alt": "Svinjski vrat u lepinji sa salatom i jogurt dipom"
     }
    ],
    [
     {
      "jelo": "Engleski mafin sa kajganom, pilećom šunkom i rukolom",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa mladim sirom, ajvarom i povrćem"
     },
     {
      "jelo": "Ovsene kocke sa jabukom i kremom od urmi",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
-     "jelo": "Ćureći file sa sosom od pečene paprike, uz pire od karfiola i kus kus",
-     "posno": false
+     "jelo": "Pileći file u kremastom sosu od pečuraka, uz pire od krompira",
+     "posno": false,
+     "alt": "Juneće ćufte sa pečenim krompirom i salatom"
     },
     {
-     "jelo": "Činija sa svinjskim vratom, pečenim batatom, kupus salatom i jogurt dipom",
-     "posno": false
+     "jelo": "Činija sa krmenadlom, pirinčem, kupus salatom i jogurt dipom",
+     "posno": false,
+     "alt": "Tuna sa pirinčem i kupus salatom"
     }
    ],
    [
     {
-     "jelo": "Tortilja sa musom od lososa, kuvanim jajetom i zelenom salatom",
-     "posno": false
+     "jelo": "Ovsena kaša sa kruškom, orasima i grčkim jogurtom",
+     "posno": false,
+     "alt": "Omlet sa sirom i paprikom, uz integralni hleb"
     },
     {
      "jelo": "Posni raw kolač sa kokosom i čokoladom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
-     "jelo": "Tuna sa sosom od paradajza i maslina, uz pire od celera i integralni pirinač",
-     "posno": false
+     "jelo": "Brancin sa sosom od belog luka i peršuna, uz pire od celera i integralni pirinač",
+     "posno": false,
+     "alt": "Oslić sa pirinčem i blitvom"
     },
     {
-     "jelo": "Heljdine nudle sa gamborima, povrćem i sosom od đumbira",
-     "posno": false
+     "jelo": "Ćuretina sa pečenim krompirom, zelenom salatom i caciki dipom",
+     "posno": false,
+     "alt": "Svinjski vrat sa kus kusom i caciki"
     }
    ],
    [
     {
      "jelo": "Fritata sa krompirom i paprikom, mus od sira i svinjska šunka",
-     "posno": false
+     "posno": false,
+     "alt": "Sendvič od integralnog hleba sa ćurećom šunkom i povrćem"
     },
     {
      "jelo": "Kolač od čokolade i banane sa vanila kremom",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
-     "jelo": "Pileći file sa sosom od pečuraka i estragona, uz pire od šargarepe i heljdu",
-     "posno": false
+     "jelo": "Juneći gulaš sa pireom od krompira",
+     "posno": false,
+     "alt": "Svinjski gulaš sa pirinčem"
     },
     {
-     "jelo": "Tortilja sa ćurećim ćuftama, salatom od kupusa i jogurt dipom",
-     "posno": false
+     "jelo": "Tortilja sa piletinom, zelenom salatom i caciki dipom",
+     "posno": false,
+     "alt": "Losos sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Bejgl sa musom od jaja, pečenom paprikom i ćurećom šunkom",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa mladim sirom, svinjskom šunkom i povrćem"
     },
     {
      "jelo": "Raw kolač sa malinom i bademom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
-     "jelo": "Juneći but sa demiglas sosom, uz pire od brokolija i pečeni batat",
-     "posno": false
+     "jelo": "Krmenadla sa demiglas sosom, uz pire od brokolija i pečeni krompir",
+     "posno": false,
+     "alt": "Juneće ćufte sa kus kusom i brokolijem"
     },
     {
-     "jelo": "Svinjski file sa kinoom, pečenim povrćem i čimičuri salsom",
-     "posno": false
+     "jelo": "Ćuretina sa pirinčem, grilovanim povrćem i čimičuri salsom",
+     "posno": false,
+     "alt": "Tuna sa pirinčem i salatom"
     }
    ]
   ],
@@ -427,379 +511,463 @@
    [
     {
      "jelo": "Otvoreni sendvič na hlebu od kiselog testa sa musom od jaja, musom od sira i krastavcem",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa namazom od tune, paradajzom i krastavcem"
     },
     {
      "jelo": "Chia puding sa kokosom i kakaom",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
      "jelo": "Losos sa sosom od sušenog paradajza, uz pire od karfiola i integralni pirinač",
-     "posno": false
+     "posno": false,
+     "alt": "Oslić sa pirinčem i salatom"
     },
     {
      "jelo": "Činija sa halumijem, pečenim batatom, crvenim kupusom i jogurt dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa kus kusom i salatom"
     }
    ],
    [
     {
      "jelo": "Kajgana sa musom od lososa, pečenim paradajzom i integralnim hlepčićem",
-     "posno": false
+     "posno": false,
+     "alt": "Proja sa sirom i jogurtom"
     },
     {
      "jelo": "Ovsena kaša sa kikiriki puterom i kokosom",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
      "jelo": "Oslić sa velute sosom od mirođije, uz pire od pečene šargarepe i bulgur",
-     "posno": false
+     "posno": false,
+     "alt": "Tuna sa krompirom i blitvom"
     },
     {
      "jelo": "Tortilja sa pasuljem, pečenom paprikom i salsom od kukuruza",
-     "posno": false
+     "posno": false,
+     "alt": "Halumi sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Ovsena kaša sa borovnicama, bademom i grčkim jogurtom",
-     "posno": false
+     "posno": false,
+     "alt": "Kajgana sa sirom i paradajzom, uz integralni hleb"
     },
     {
      "jelo": "Raw kocka od šargarepe sa kremom od indijskog oraha",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Orada sa sosom od maslina, uz pire od brokolija i kinou",
-     "posno": false
+     "posno": false,
+     "alt": "Brancin sa krompirom i blitvom"
     },
     {
      "jelo": "Ćufte od sočiva i povrća sa kus kusom, pečenom cveklom i dipom od mente",
-     "posno": false
+     "posno": false,
+     "alt": "Falafel sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Tortilja sa kajganom, musom od sira, salatom i začinjenim majonezom",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa sardinom i povrćem"
     },
     {
      "jelo": "Kolač od jabuke i cimeta sa vanila kremom",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
      "jelo": "Brancin sa sosom od senfa, uz pire od bundeve i orzo sa spanaćem",
-     "posno": false
+     "posno": false,
+     "alt": "Pastrmka sa krompirom i blitvom"
     },
     {
      "jelo": "Leblebija na kineski način sa brokolijem, paprikom i jasmin pirinčem",
-     "posno": false
+     "posno": false,
+     "alt": "Halumi sa pečenim krompirom i salatom"
     }
    ],
    [
     {
      "jelo": "Bejgl sa salatom od jaja, rukolom i krastavcem",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa mladim sirom, ajvarom i povrćem"
     },
     {
      "jelo": "Posni čokoladni mafin sa kremom od kikiriki putera",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Pastrmka sa zelenim sosom od začinskog bilja, uz pire od krompira i pečenu šargarepu",
-     "posno": false
+     "posno": false,
+     "alt": "Losos sa pirinčem i salatom"
     },
     {
      "jelo": "Činija sa sočivom, bulgurom, pečenom bundevom, narom i tahini dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pirinčem i povrćem"
     }
    ],
    [
     {
      "jelo": "Ovsena pita sa tikvicama i šargarepom, uz mus od lososa i zelenu salatu",
-     "posno": false
+     "posno": false,
+     "alt": "Omlet sa sirom i povrćem, uz integralni hleb"
     },
     {
      "jelo": "Raw brownie sa orasima i kremom od maline",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Tuna sa sosom od pečuraka, uz pire od batata i basmati pirinač",
-     "posno": false
+     "posno": false,
+     "alt": "Orada sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Heljdine nudle sa edamameom, kineskim kupusom i susamom",
-     "posno": false
+     "posno": false,
+     "alt": "Falafel sa kus kusom i povrćem"
     }
    ],
    [
     {
      "jelo": "Fritata sa batatom i brokolijem, uz mus od sira i zelenu salatu",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa namazom od tune i povrćem"
     },
     {
      "jelo": "Posni mafin od banane i ovsa sa kakao kremom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Gambori u kremastom sosu od pečuraka sa pireom od krompira",
-     "posno": false
+     "posno": false,
+     "alt": "Losos sa pirinčem i salatom"
     },
     {
      "jelo": "Pljeskavice od sočiva sa kinoom, pečenim povrćem i caciki dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Halumi u lepinji sa salatom i caciki"
     }
    ],
    [
     {
      "jelo": "Kajgana sa vlašcem, pečenim paradajzom i musom od sira, uz integralni hlepčić",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa namazom od tune i povrćem"
     },
     {
      "jelo": "Raw kocka od kakaa i lešnika",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Losos sa sosom od kapara, uz pire od krompira i pečenu šargarepu",
-     "posno": false
+     "posno": false,
+     "alt": "Oslić sa pirinčem i salatom"
     },
     {
      "jelo": "Tortilja sa halumijem, kukuruzom i salsom od paradajza",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Tramezzino sa musom od lososa, krastavcem i kuvanim jajetom",
-     "posno": false
+     "posno": false,
+     "alt": "Proja sa sirom i jogurtom"
     },
     {
      "jelo": "Ovseni kolač sa jabukom i kremom od vanile",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
      "jelo": "Tuna u kremastom sosu od pečene paprike sa pireom od krompira",
-     "posno": false
+     "posno": false,
+     "alt": "Losos sa pirinčem i salatom"
     },
     {
      "jelo": "Leblebija na marokanski način sa kus kusom, pečenom šargarepom i dipom od mente",
-     "posno": false
+     "posno": false,
+     "alt": "Halumi sa pirinčem i povrćem"
     }
    ],
    [
     {
      "jelo": "Kukuruzna pita sa prazilukom, mus od sira i kuvano jaje",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa sardinom, paradajzom i lukom"
     },
     {
      "jelo": "Posni chia puding sa kakaom i višnjom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Orada sa sosom od limuna i đumbira, uz pire od celera i jasmin pirinač",
-     "posno": false
+     "posno": false,
+     "alt": "Brancin sa krompirom i blitvom"
     },
     {
      "jelo": "Činija sa pasuljem, bulgurom, pečenim povrćem i tahini dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Falafel sa pečenim krompirom i salatom"
     }
    ],
    [
     {
      "jelo": "Ovsena kaša sa jabukom, cimetom i grčkim jogurtom",
-     "posno": false
+     "posno": false,
+     "alt": "Kajgana sa sirom i paradajzom, uz integralni hleb"
     },
     {
      "jelo": "Banana bread sa kremom od lešnika i kakaa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Oslić u sosu od paradajza i bosiljka, uz pire od karfiola i orzo",
-     "posno": false
+     "posno": false,
+     "alt": "Tuna sa krompirom i blitvom"
     },
     {
      "jelo": "Pirinčane nudle sa edamameom, paprikom i susamom",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pirinčem i povrćem"
     }
    ],
    [
     {
      "jelo": "Fritata sa krompirom i tikvicama, mus od tune i zelena salata",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa mladim sirom, ajvarom i povrćem"
     },
     {
      "jelo": "Posni brownie od urmi sa kremom od kokosa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Brancin sa sosom od limuna i badema, uz pire od batata i integralni pirinač",
-     "posno": false
+     "posno": false,
+     "alt": "Pastrmka sa krompirom i blitvom"
     },
     {
      "jelo": "Halumi sa kinoom, pečenim povrćem i salsom od paradajza",
-     "posno": false
+     "posno": false,
+     "alt": "Pasulj sa kus kusom i salatom"
     }
    ],
    [
     {
      "jelo": "Bejgl sa salatom od jaja, krastavcem i rukolom",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa namazom od tune i povrćem"
     },
     {
      "jelo": "Posni mafin od kakaa i višnje sa kremom od kokosa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Pastrmka sa sosom od mirođije, uz pire od krompira i boraniju",
-     "posno": false
+     "posno": false,
+     "alt": "Oslić sa pirinčem i boranijom"
     },
     {
      "jelo": "Tortilja sa falafelom, krastavcem i caciki dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Halumi sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Tortilja sa kajganom, musom od lososa i zelenom salatom",
-     "posno": false
+     "posno": false,
+     "alt": "Proja sa sirom i jogurtom"
     },
     {
      "jelo": "Kolač od bundeve i cimeta sa kremom od urmi",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Gambori u sosu od limuna, uz pire od bundeve i bulgur",
-     "posno": false
+     "posno": false,
+     "alt": "Losos sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Činija sa pečenim karfiolom, leblebijom, basmati pirinčem i dipom od senfa",
-     "posno": false
+     "posno": false,
+     "alt": "Halumi sa kus kusom i salatom"
     }
    ],
    [
     {
      "jelo": "Ovsena pita sa brokolijem, uz mus od tune i kuvano jaje",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa mladim sirom, ajvarom i povrćem"
     },
     {
      "jelo": "Raw čizkejk od indijskog oraha sa borovnicama",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Brancin sa sosom od limuna, uz pire od celera i pečeni krompir",
-     "posno": false
+     "posno": false,
+     "alt": "Orada sa krompirom i blitvom"
     },
     {
      "jelo": "Pirinčane nudle sa hrskavom leblebijom, šargarepom i kikiriki sosom",
-     "posno": false
+     "posno": false,
+     "alt": "Halumi sa pirinčem i povrćem"
     }
    ],
    [
     {
      "jelo": "Ovsena kaša sa bananom, kakaom i grčkim jogurtom",
-     "posno": false
+     "posno": false,
+     "alt": "Omlet sa sirom i paprikom, uz integralni hleb"
     },
     {
      "jelo": "Kolač od višnje i ovsa sa vanila kremom",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
      "jelo": "Losos sa sosom od meda i senfa, uz pire od batata i kinou",
-     "posno": false
+     "posno": false,
+     "alt": "Tuna sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Tortilja sa halumijem, pečenom paprikom i jogurt dipom sa vlašcem",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Kajgana sa musom od lososa, pečurkama i hlebom od kiselog testa",
-     "posno": false
+     "posno": false,
+     "alt": "Proja sa sirom i jogurtom"
     },
     {
      "jelo": "Posni kolač od maka i limuna sa kremom od indijskog oraha",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Orada sa sosom od limuna i maslina, uz pire od brokolija i pečeni krompir",
-     "posno": false
+     "posno": false,
+     "alt": "Pastrmka sa pirinčem i blitvom"
     },
     {
      "jelo": "Falafel sa kinoom, pečenim povrćem i dipom od pečene paprike",
-     "posno": false
+     "posno": false,
+     "alt": "Halumi u lepinji sa salatom"
     }
    ],
    [
     {
      "jelo": "Engleski mafin sa kajganom, musom od sira i rukolom",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa sardinom i povrćem"
     },
     {
      "jelo": "Ovsene kocke sa jabukom i kremom od urmi",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Tuna sa sosom od pečene paprike, uz pire od karfiola i kus kus",
-     "posno": false
+     "posno": false,
+     "alt": "Losos sa pirinčem i salatom"
     },
     {
      "jelo": "Činija sa pasuljem, pečenim batatom, kupus salatom i jogurt dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Falafel sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Tortilja sa kajganom, musom od sira i zelenom salatom",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa namazom od tune i povrćem"
     },
     {
      "jelo": "Posni raw kolač sa kokosom i čokoladom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Pastrmka sa sosom od kapara, uz pire od celera i integralni pirinač",
-     "posno": false
+     "posno": false,
+     "alt": "Oslić sa krompirom i blitvom"
     },
     {
      "jelo": "Heljdine nudle sa edamameom, povrćem i sosom od đumbira",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pečenim krompirom i salatom"
     }
    ],
    [
     {
      "jelo": "Fritata sa krompirom i paprikom, mus od lososa i zelena salata",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa mladim sirom, ajvarom i povrćem"
     },
     {
      "jelo": "Kolač od čokolade i banane sa vanila kremom",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
      "jelo": "Oslić sa sosom od pečuraka i estragona, uz pire od šargarepe i heljdu",
-     "posno": false
+     "posno": false,
+     "alt": "Brancin sa pirinčem i salatom"
     },
     {
      "jelo": "Tortilja sa falafelom, salatom od kupusa i jogurt dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Halumi sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Bejgl sa musom od jaja, pečenom paprikom i musom od sira",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa sardinom, paradajzom i lukom"
     },
     {
      "jelo": "Raw kolač sa malinom i bademom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Gambori u sosu od belog luka, uz pire od brokolija i pečeni batat",
-     "posno": false
+     "posno": false,
+     "alt": "Tuna sa pirinčem i salatom"
     },
     {
      "jelo": "Halumi sa kinoom, pečenim povrćem i čimičuri salsom",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pirinčem i grilovanim povrćem"
     }
    ]
   ],
@@ -807,379 +975,463 @@
    [
     {
      "jelo": "Otvoreni sendvič na hlebu od kiselog testa sa musom od jaja, musom od sira i krastavcem",
-     "posno": false
+     "posno": false,
+     "alt": "Proja sa sirom i jogurtom"
     },
     {
      "jelo": "Chia puding sa kokosom i kakaom",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
      "jelo": "Kuglice od leblebije u sosu od sušenog paradajza, uz pire od karfiola i integralni pirinač",
-     "posno": false
+     "posno": false,
+     "alt": "Kuglice od sočiva sa pirinčem i salatom"
     },
     {
      "jelo": "Činija sa pečenim tofuom, batatom, crvenim kupusom i tahini dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa kus kusom i salatom"
     }
    ],
    [
     {
      "jelo": "Kajgana sa musom od sira, pečenim paradajzom i integralnim hlepčićem",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa mladim sirom, ajvarom i povrćem"
     },
     {
      "jelo": "Ovsena kaša sa kikiriki puterom i kokosom",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
      "jelo": "Sejtan sa sosom od zelenog bibera, uz pire od pečene šargarepe i bulgur",
-     "posno": false
+     "posno": false,
+     "alt": "Tofu sa pirinčem i salatom"
     },
     {
      "jelo": "Tortilja sa pasuljem, pečenom paprikom i salsom od kukuruza",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Ovsena kaša sa borovnicama, bademom i grčkim jogurtom",
-     "posno": false
+     "posno": false,
+     "alt": "Kajgana sa sirom i paradajzom, uz integralni hleb"
     },
     {
      "jelo": "Raw kocka od šargarepe sa kremom od indijskog oraha",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Pečeni tofu sa sosom od limuna i kapara, uz pire od brokolija i kinou",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Falafel sa kus kusom, pečenom cveklom i tahini dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Pljeskavica od sočiva u lepinji sa salatom i ajvarom"
     }
    ],
    [
     {
      "jelo": "Tortilja sa kajganom, musom od sira, salatom i začinjenim majonezom",
-     "posno": false
+     "posno": false,
+     "alt": "Proja sa sirom i jogurtom"
     },
     {
      "jelo": "Kolač od jabuke i cimeta sa vanila kremom",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
      "jelo": "Sojini medaljoni sa sosom od senfa, uz pire od bundeve i orzo sa spanaćem",
-     "posno": false
+     "posno": false,
+     "alt": "Kuglice od sočiva sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Leblebija na kineski način sa brokolijem, paprikom i jasmin pirinčem",
-     "posno": false
+     "posno": false,
+     "alt": "Pasulj sa pirinčem i povrćem"
     }
    ],
    [
     {
      "jelo": "Bejgl sa salatom od jaja, rukolom i krastavcem",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa mladim sirom, ajvarom i povrćem"
     },
     {
      "jelo": "Posni čokoladni mafin sa kremom od kikiriki putera",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Kuglice od pasulja sa zelenim sosom od začinskog bilja, uz pire od krompira i pečenu šargarepu",
-     "posno": false
+     "posno": false,
+     "alt": "Tofu sa pirinčem i salatom"
     },
     {
      "jelo": "Halumi sa bulgurom, pečenom bundevom, narom i jogurt dipom od mente",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pirinčem i povrćem"
     }
    ],
    [
     {
      "jelo": "Ovsena pita sa tikvicama i šargarepom, mus od sira i kuvano jaje",
-     "posno": false
+     "posno": false,
+     "alt": "Omlet sa povrćem, uz integralni hleb i jogurt"
     },
     {
      "jelo": "Raw brownie sa orasima i kremom od maline",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Sejtan sa sosom od šumskih pečuraka, uz pire od batata i basmati pirinač",
-     "posno": false
+     "posno": false,
+     "alt": "Kuglice od leblebije sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Heljdine nudle sa tofuom, kineskim kupusom i susamom",
-     "posno": false
+     "posno": false,
+     "alt": "Sočivo sa kus kusom i povrćem"
     }
    ],
    [
     {
      "jelo": "Fritata sa batatom i brokolijem, uz mus od sira i zelenu salatu",
-     "posno": false
+     "posno": false,
+     "alt": "Proja sa sirom i jogurtom"
     },
     {
      "jelo": "Posni mafin od banane i ovsa sa kakao kremom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Stroganov od pečuraka i sojinih ljuspica sa pireom od krompira",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa pirinčem i povrćem"
     },
     {
      "jelo": "Pljeskavice od sočiva sa kinoom, pečenim povrćem i dipom od krastavca",
-     "posno": false
+     "posno": false,
+     "alt": "Falafel u lepinji sa salatom"
     }
    ],
    [
     {
      "jelo": "Kajgana sa musom od sira, spanaćem i hlebom od kiselog testa",
-     "posno": false
+     "posno": false,
+     "alt": "Proja sa sirom i jogurtom"
     },
     {
      "jelo": "Raw kocka od kakaa i lešnika",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Sejtan sa tamnim sosom od povrća, uz pire od krompira i pečenu šargarepu",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pirinčem i salatom"
     },
     {
      "jelo": "Tortilja sa sojinim ljuspicama na meksički način, kukuruzom i salsom od paradajza",
-     "posno": false
+     "posno": false,
+     "alt": "Pasulj sa pirinčem i povrćem"
     }
    ],
    [
     {
      "jelo": "Tramezzino sa salatom od jaja, krastavcem i musom od sira",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa mladim sirom, ajvarom i povrćem"
     },
     {
      "jelo": "Ovseni kolač sa jabukom i kremom od vanile",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
      "jelo": "Paprikaš od sočiva i bukovača sa pireom od krompira",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa pirinčem i povrćem"
     },
     {
      "jelo": "Leblebija na marokanski način sa kus kusom, pečenom šargarepom i dipom od mente",
-     "posno": false
+     "posno": false,
+     "alt": "Tofu sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Kukuruzna pita sa prazilukom, mus od sira i kuvano jaje",
-     "posno": false
+     "posno": false,
+     "alt": "Kajgana sa paradajzom i paprikom, uz integralni hleb"
     },
     {
      "jelo": "Posni chia puding sa kakaom i višnjom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Tofu sa sosom od pomorandže, uz pire od celera i jasmin pirinač",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Činija sa pasuljem, bulgurom, pečenim povrćem i tahini dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pečenim krompirom i salatom"
     }
    ],
    [
     {
      "jelo": "Ovsena kaša sa bananom, kikiriki puterom i grčkim jogurtom",
-     "posno": false
+     "posno": false,
+     "alt": "Omlet sa sirom i povrćem, uz integralni hleb"
     },
     {
      "jelo": "Banana bread sa kremom od lešnika i kakaa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Kuglice od leblebije u sosu od paradajza i bosiljka, uz pire od karfiola i orzo",
-     "posno": false
+     "posno": false,
+     "alt": "Kuglice od sočiva sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Sejtan na kineski način sa pirinčanim nudlama, paprikom i susamom",
-     "posno": false
+     "posno": false,
+     "alt": "Tofu sa pirinčem i povrćem"
     }
    ],
    [
     {
      "jelo": "Fritata sa krompirom i tikvicama, mus od sira i zelena salata",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa mladim sirom, ajvarom i povrćem"
     },
     {
      "jelo": "Posni brownie od urmi sa kremom od kokosa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Ćufte od zelenog sočiva sa sosom od limuna, uz pire od batata i integralni pirinač",
-     "posno": false
+     "posno": false,
+     "alt": "Kuglice od pasulja sa pirinčem i salatom"
     },
     {
      "jelo": "Tofu sa kinoom, pečenim povrćem i salsom od paradajza",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa kus kusom i salatom"
     }
    ],
    [
     {
      "jelo": "Bejgl sa salatom od jaja, krastavcem i rukolom",
-     "posno": false
+     "posno": false,
+     "alt": "Proja sa sirom i jogurtom"
     },
     {
      "jelo": "Posni mafin od kakaa i višnje sa kremom od kokosa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Gulaš od sojinih ljuspica i povrća sa pireom od krompira",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa pirinčem i povrćem"
     },
     {
      "jelo": "Tortilja sa falafelom, krastavcem i tahini dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Pljeskavica od sočiva sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Tortilja sa salatom od jaja, musom od sira i zelenom salatom",
-     "posno": false
+     "posno": false,
+     "alt": "Kuvana jaja sa sirom, paradajzom i integralnim hlebom"
     },
     {
      "jelo": "Kolač od bundeve i cimeta sa kremom od urmi",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Sejtan sa sosom od majkine dušice i limuna, uz pire od bundeve i bulgur",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Činija sa tofuom, basmati pirinčem, brokolijem i dipom od senfa",
-     "posno": false
+     "posno": false,
+     "alt": "Pasulj sa kus kusom i brokolijem"
     }
    ],
    [
     {
      "jelo": "Ovsena pita sa brokolijem, mus od sira i kuvano jaje",
-     "posno": false
+     "posno": false,
+     "alt": "Proja sa sirom i jogurtom"
     },
     {
      "jelo": "Raw čizkejk od indijskog oraha sa borovnicama",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Sejtan u sosu od šumskih pečuraka, uz pire od celera i pečeni krompir",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa kus kusom i salatom"
     },
     {
      "jelo": "Pirinčane nudle sa tofuom, šargarepom i kikiriki sosom",
-     "posno": false
+     "posno": false,
+     "alt": "Pasulj sa pirinčem i povrćem"
     }
    ],
    [
     {
      "jelo": "Ovsena kaša sa kakaom, malinom i grčkim jogurtom",
-     "posno": false
+     "posno": false,
+     "alt": "Kajgana sa sirom i paradajzom, uz integralni hleb"
     },
     {
      "jelo": "Kolač od višnje i ovsa sa vanila kremom",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
      "jelo": "Kari od leblebije i spanaća, uz pire od batata i kinou",
-     "posno": false
+     "posno": false,
+     "alt": "Tofu sa pirinčem i spanaćem"
     },
     {
      "jelo": "Tortilja sa pasuljem, pečenom paprikom i dipom od vlašca",
-     "posno": false
+     "posno": false,
+     "alt": "Sočivo sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Kajgana sa pečurkama, musom od sira i hlebom od kiselog testa",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa mladim sirom, ajvarom i povrćem"
     },
     {
      "jelo": "Posni kolač od maka i limuna sa kremom od indijskog oraha",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Tofu sa sosom od mirođije, uz pire od brokolija i pečeni krompir",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa pirinčem i salatom"
     },
     {
      "jelo": "Pljeskavice od sočiva i povrća sa kinoom i dipom od pečene paprike",
-     "posno": false
+     "posno": false,
+     "alt": "Falafel u lepinji sa salatom"
     }
    ],
    [
     {
      "jelo": "Engleski mafin sa kajganom, sirom i rukolom",
-     "posno": false
+     "posno": false,
+     "alt": "Proja sa sirom i jogurtom"
     },
     {
      "jelo": "Ovsene kocke sa jabukom i kremom od urmi",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Sejtan sa sosom od pečene paprike, uz pire od karfiola i kus kus",
-     "posno": false
+     "posno": false,
+     "alt": "Tofu sa pirinčem i salatom"
     },
     {
      "jelo": "Činija sa falafelom, pečenim batatom, kupus salatom i tahini dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Pljeskavica od pasulja u lepinji sa salatom i ajvarom"
     }
    ],
    [
     {
      "jelo": "Tortilja sa salatom od jaja, musom od sira i zelenom salatom",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa mladim sirom, ajvarom i povrćem"
     },
     {
      "jelo": "Posni raw kolač sa kokosom i čokoladom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Ćufte od sojinih ljuspica u sosu od paradajza, uz pire od celera i integralni pirinač",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Heljdine nudle sa povrćem, hrskavom leblebijom i sosom od đumbira",
-     "posno": false
+     "posno": false,
+     "alt": "Sočivo sa kus kusom i povrćem"
     }
    ],
    [
     {
      "jelo": "Fritata sa krompirom i paprikom, mus od sira i zelena salata",
-     "posno": false
+     "posno": false,
+     "alt": "Proja sa sirom i jogurtom"
     },
     {
      "jelo": "Kolač od čokolade i banane sa vanila kremom",
-     "posno": false
+     "posno": false,
+     "alt": null
     },
     {
      "jelo": "Kuglice od pasulja sa sosom od pečuraka, uz pire od šargarepe i heljdu",
-     "posno": false
+     "posno": false,
+     "alt": "Kuglice od leblebije sa pirinčem i salatom"
     },
     {
      "jelo": "Tortilja sa sejtanom, salatom od kupusa i dipom od mente",
-     "posno": false
+     "posno": false,
+     "alt": "Tofu sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Bejgl sa musom od jaja, pečenom paprikom i rukolom",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa mladim sirom, ajvarom i povrćem"
     },
     {
      "jelo": "Raw kolač sa malinom i bademom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Gulaš od sočiva i povrća, uz pire od brokolija i pečeni batat",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa pirinčem i povrćem"
     },
     {
      "jelo": "Tofu sa kinoom, pečenim povrćem i čimičuri salsom",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pirinčem i grilovanim povrćem"
     }
    ]
   ],
@@ -1187,379 +1439,463 @@
    [
     {
      "jelo": "Ovsena kaša na bademovom mleku sa bananom, kikiriki puterom i biljnim proteinom",
-     "posno": false
+     "posno": false,
+     "alt": "Posna proja sa ajvarom i pečenom paprikom"
     },
     {
      "jelo": "Raw kolač sa višnjom i kakaom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Kuglice od leblebije u sosu od sušenog paradajza, uz pire od karfiola i integralni pirinač",
-     "posno": false
+     "posno": false,
+     "alt": "Kuglice od sočiva sa pirinčem i salatom"
     },
     {
      "jelo": "Činija sa pečenim tofuom, batatom, crvenim kupusom i tahini dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa kus kusom i salatom"
     }
    ],
    [
     {
      "jelo": "Posna proja sa tofu kajganom, pečenom paprikom i avokadom",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa ajvarom, pečenim pečurkama i povrćem"
     },
     {
      "jelo": "Posni mafin od šargarepe i ovsa sa kremom od indijskog oraha",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Sejtan sa sosom od zelenog bibera, uz pire od pečene šargarepe i bulgur",
-     "posno": false
+     "posno": false,
+     "alt": "Tofu sa pirinčem i salatom"
     },
     {
      "jelo": "Tortilja sa pasuljem, pečenom paprikom i salsom od kukuruza",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Posne ovsene palačinke sa kremom od kikiriki putera i bananom",
-     "posno": true
+     "posno": true,
+     "alt": "Posna ovsena kaša sa jabukom i orasima"
     },
     {
      "jelo": "Raw kocka od šargarepe sa kremom od indijskog oraha",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Pečeni tofu sa sosom od limuna i kapara, uz pire od brokolija i kinou",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Falafel sa kus kusom, pečenom cveklom i tahini dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Pljeskavica od sočiva u lepinji sa salatom i ajvarom"
     }
    ],
    [
     {
      "jelo": "Otvoreni sendvič sa tofu kajganom, kremom od avokada i pečenim paradajzom",
-     "posno": false
+     "posno": false,
+     "alt": "Posna proja sa ajvarom i pečenom paprikom"
     },
     {
      "jelo": "Posni kolač od jabuke i cimeta sa kremom od urmi",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Sojini medaljoni sa sosom od senfa, uz pire od bundeve i orzo sa spanaćem",
-     "posno": false
+     "posno": false,
+     "alt": "Kuglice od sočiva sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Leblebija na kineski način sa brokolijem, paprikom i jasmin pirinčem",
-     "posno": false
+     "posno": false,
+     "alt": "Pasulj sa pirinčem i povrćem"
     }
    ],
    [
     {
      "jelo": "Bejgl sa posnim namazom od indijskog oraha, krastavcem i rukolom",
-     "posno": false
+     "posno": false,
+     "alt": "Posna ovsena kaša sa šljivama i orasima"
     },
     {
      "jelo": "Posni čokoladni mafin sa kremom od kikiriki putera",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Kuglice od pasulja sa zelenim sosom od začinskog bilja, uz pire od krompira i pečenu šargarepu",
-     "posno": false
+     "posno": false,
+     "alt": "Tofu sa pirinčem i salatom"
     },
     {
      "jelo": "Činija sa sočivom, bulgurom, pečenom bundevom i tahini dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pirinčem i povrćem"
     }
    ],
    [
     {
      "jelo": "Posna ovsena pita sa tikvicama i šargarepom, uz hrskavu leblebiju i zelenu salatu",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa ajvarom, pečenim pečurkama i povrćem"
     },
     {
      "jelo": "Raw brownie sa orasima i kremom od maline",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Sejtan sa sosom od šumskih pečuraka, uz pire od batata i basmati pirinač",
-     "posno": false
+     "posno": false,
+     "alt": "Kuglice od leblebije sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Heljdine nudle sa tofuom, kineskim kupusom i susamom",
-     "posno": false
+     "posno": false,
+     "alt": "Sočivo sa kus kusom i povrćem"
     }
    ],
    [
     {
      "jelo": "Fritata od leblebijinog brašna sa krompirom i spanaćem, uz zelenu salatu",
-     "posno": false
+     "posno": false,
+     "alt": "Posna ovsena kaša sa jabukom i orasima"
     },
     {
      "jelo": "Posni mafin od banane i ovsa sa kakao kremom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Stroganov od pečuraka i sojinih ljuspica sa pireom od krompira",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa pirinčem i povrćem"
     },
     {
      "jelo": "Pljeskavice od sočiva sa kinoom, pečenim povrćem i dipom od krastavca",
-     "posno": false
+     "posno": false,
+     "alt": "Falafel u lepinji sa salatom"
     }
    ],
    [
     {
      "jelo": "Posna kukuruzna pita sa spanaćem, uz tofu kajganu",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa ajvarom, pečenim pečurkama i povrćem"
     },
     {
      "jelo": "Raw kocka od kakaa i lešnika",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Sejtan sa tamnim sosom od povrća, uz pire od krompira i pečenu šargarepu",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pirinčem i salatom"
     },
     {
      "jelo": "Tortilja sa sojinim ljuspicama na meksički način, kukuruzom i salsom od paradajza",
-     "posno": false
+     "posno": false,
+     "alt": "Pasulj sa pirinčem i povrćem"
     }
    ],
    [
     {
      "jelo": "Ovsena kaša na ovsenom mleku sa jabukom, cimetom, orasima i biljnim proteinom",
-     "posno": false
+     "posno": false,
+     "alt": "Posna proja sa ajvarom i pečenom paprikom"
     },
     {
      "jelo": "Posni ovseni kolač sa jabukom i kremom od indijskog oraha",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Paprikaš od sočiva i bukovača sa pireom od krompira",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa pirinčem i povrćem"
     },
     {
      "jelo": "Leblebija na marokanski način sa kus kusom, pečenom šargarepom i dipom od mente",
-     "posno": false
+     "posno": false,
+     "alt": "Tofu sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Posne ovsene palačinke sa kremom od lešnika i malinom",
-     "posno": true
+     "posno": true,
+     "alt": "Posna ovsena kaša sa šljivama i orasima"
     },
     {
      "jelo": "Posni chia puding sa kakaom i višnjom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Tofu sa sosom od pomorandže, uz pire od celera i jasmin pirinač",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Činija sa pasuljem, bulgurom, pečenim povrćem i tahini dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pečenim krompirom i salatom"
     }
    ],
    [
     {
      "jelo": "Burito sa tofu kajganom, kukuruzom i avokadom",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa ajvarom, pečenim pečurkama i povrćem"
     },
     {
      "jelo": "Banana bread sa kremom od lešnika i kakaa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Kuglice od leblebije u sosu od paradajza i bosiljka, uz pire od karfiola i orzo",
-     "posno": false
+     "posno": false,
+     "alt": "Kuglice od sočiva sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Sejtan na kineski način sa pirinčanim nudlama, paprikom i susamom",
-     "posno": false
+     "posno": false,
+     "alt": "Tofu sa pirinčem i povrćem"
     }
    ],
    [
     {
      "jelo": "Otvoreni sendvič sa kremom od avokada, pečenim pečurkama i posnim namazom od indijskog oraha",
-     "posno": false
+     "posno": false,
+     "alt": "Posna ovsena kaša sa jabukom i orasima"
     },
     {
      "jelo": "Posni brownie od urmi sa kremom od kokosa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Ćufte od zelenog sočiva sa sosom od limuna, uz pire od batata i integralni pirinač",
-     "posno": false
+     "posno": false,
+     "alt": "Kuglice od pasulja sa pirinčem i salatom"
     },
     {
      "jelo": "Tofu sa kinoom, pečenim povrćem i salsom od paradajza",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa kus kusom i salatom"
     }
    ],
    [
     {
      "jelo": "Posni bejgl sa namazom od indijskog oraha, krastavcem i rukolom",
-     "posno": true
+     "posno": true,
+     "alt": "Posna proja sa ajvarom i pečenom paprikom"
     },
     {
      "jelo": "Posni mafin od kakaa i višnje sa kremom od kokosa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Gulaš od sojinih ljuspica i povrća sa pireom od krompira",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa pirinčem i povrćem"
     },
     {
      "jelo": "Tortilja sa falafelom, krastavcem i tahini dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Pljeskavica od sočiva sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Fritata od leblebijinog brašna sa krompirom i paprikom, uz zelenu salatu",
-     "posno": false
+     "posno": false,
+     "alt": "Posna ovsena kaša sa šljivama i orasima"
     },
     {
      "jelo": "Kolač od bundeve i cimeta sa kremom od urmi",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Sejtan sa sosom od majkine dušice i limuna, uz pire od bundeve i bulgur",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Činija sa tofuom, basmati pirinčem, brokolijem i dipom od senfa",
-     "posno": false
+     "posno": false,
+     "alt": "Pasulj sa kus kusom i brokolijem"
     }
    ],
    [
     {
      "jelo": "Ovsena kaša sa kakaom, malinom i biljnim proteinom",
-     "posno": false
+     "posno": false,
+     "alt": "Integralni hleb sa ajvarom, pečenim pečurkama i povrćem"
     },
     {
      "jelo": "Raw čizkejk od indijskog oraha sa borovnicama",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Sejtan u sosu od šumskih pečuraka, uz pire od celera i pečeni krompir",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa kus kusom i salatom"
     },
     {
      "jelo": "Pirinčane nudle sa tofuom, šargarepom i kikiriki sosom",
-     "posno": false
+     "posno": false,
+     "alt": "Pasulj sa pirinčem i povrćem"
     }
    ],
    [
     {
      "jelo": "Bejgl sa tofu kajganom, paprikom i avokadom",
-     "posno": false
+     "posno": false,
+     "alt": "Posna proja sa ajvarom i pečenom paprikom"
     },
     {
      "jelo": "Posni kolač od višnje i ovsa sa kremom od kokosa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Kari od leblebije i spanaća, uz pire od batata i kinou",
-     "posno": false
+     "posno": false,
+     "alt": "Tofu sa pirinčem i spanaćem"
     },
     {
      "jelo": "Tortilja sa pasuljem, pečenom paprikom i dipom od vlašca",
-     "posno": false
+     "posno": false,
+     "alt": "Sočivo sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Otvoreni sendvič sa kremom od avokada, pečenim paradajzom i posnim namazom od indijskog oraha",
-     "posno": false
+     "posno": false,
+     "alt": "Posna ovsena kaša sa jabukom i orasima"
     },
     {
      "jelo": "Posni kolač od maka i limuna sa kremom od indijskog oraha",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Tofu sa sosom od mirođije, uz pire od brokolija i pečeni krompir",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa pirinčem i salatom"
     },
     {
      "jelo": "Pljeskavice od sočiva i povrća sa kinoom i dipom od pečene paprike",
-     "posno": false
+     "posno": false,
+     "alt": "Falafel u lepinji sa salatom"
     }
    ],
    [
     {
      "jelo": "Posna ovsena pita sa brokolijem i pečurkama, uz biljni jogurt i semenke",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa ajvarom, pečenim pečurkama i povrćem"
     },
     {
      "jelo": "Ovsene kocke sa jabukom i kremom od urmi",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Sejtan sa sosom od pečene paprike, uz pire od karfiola i kus kus",
-     "posno": false
+     "posno": false,
+     "alt": "Tofu sa pirinčem i salatom"
     },
     {
      "jelo": "Činija sa falafelom, pečenim batatom, kupus salatom i tahini dipom",
-     "posno": false
+     "posno": false,
+     "alt": "Pljeskavica od pasulja u lepinji sa salatom i ajvarom"
     }
    ],
    [
     {
      "jelo": "Posne ovsene palačinke sa bananom i kremom od kikiriki putera",
-     "posno": true
+     "posno": true,
+     "alt": "Posna proja sa ajvarom i pečenom paprikom"
     },
     {
      "jelo": "Posni raw kolač sa kokosom i čokoladom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Ćufte od sojinih ljuspica u sosu od paradajza, uz pire od celera i integralni pirinač",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Heljdine nudle sa povrćem, hrskavom leblebijom i sosom od đumbira",
-     "posno": false
+     "posno": false,
+     "alt": "Sočivo sa kus kusom i povrćem"
     }
    ],
    [
     {
      "jelo": "Fritata od leblebijinog brašna sa krompirom i paprikom, uz zelenu salatu",
-     "posno": false
+     "posno": false,
+     "alt": "Posna ovsena kaša sa šljivama i orasima"
     },
     {
      "jelo": "Posni kolač od čokolade i banane sa kremom od kokosa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Kuglice od pasulja sa sosom od pečuraka, uz pire od šargarepe i heljdu",
-     "posno": false
+     "posno": false,
+     "alt": "Kuglice od leblebije sa pirinčem i salatom"
     },
     {
      "jelo": "Tortilja sa sejtanom, salatom od kupusa i dipom od mente",
-     "posno": false
+     "posno": false,
+     "alt": "Tofu sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Bejgl sa kremom od avokada, pečenom paprikom i namazom od indijskog oraha",
-     "posno": false
+     "posno": false,
+     "alt": "Posna ovsena kaša sa jabukom i orasima"
     },
     {
      "jelo": "Raw kolač sa malinom i bademom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Gulaš od sočiva i povrća, uz pire od brokolija i pečeni batat",
-     "posno": false
+     "posno": false,
+     "alt": "Sejtan sa pirinčem i povrćem"
     },
     {
      "jelo": "Tofu sa kinoom, pečenim povrćem i čimičuri salsom",
-     "posno": false
+     "posno": false,
+     "alt": "Leblebija sa pirinčem i grilovanim povrćem"
     }
    ]
   ],
@@ -1567,379 +1903,463 @@
    [
     {
      "jelo": "Ovsena kaša na bademovom mleku sa bananom, kikiriki puterom i biljnim proteinom",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa namazom od tune, paradajzom i krastavcem"
     },
     {
      "jelo": "Raw kolač sa višnjom i kakaom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Oslić sa sosom od limuna i peršuna, uz pire od krompira i pečenu šargarepu",
-     "posno": true
+     "posno": true,
+     "alt": "Brancin sa blitvom i krompirom"
     },
     {
      "jelo": "Činija sa tunom, jasmin pirinčem, krastavcem i susam dresingom",
-     "posno": true
+     "posno": true,
+     "alt": "Salata od leblebije sa pirinčem, krastavcem i paradajzom"
     }
    ],
    [
     {
      "jelo": "Burito sa musom od lososa, paprikom i avokadom",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa sardinom, paradajzom i crnim lukom"
     },
     {
      "jelo": "Posni mafin od šargarepe i ovsa sa kremom od indijskog oraha",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Kuglice od sočiva u sosu od pečene paprike, uz pire od karfiola i bulgur",
-     "posno": true
+     "posno": true,
+     "alt": "Losos sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Wok sa gamborima, brokolijem i pirinčanim nudlama",
-     "posno": true
+     "posno": true,
+     "alt": "Lignje sa pirinčem i povrćem"
     }
    ],
    [
     {
      "jelo": "Posne ovsene palačinke sa kremom od kikiriki putera i bananom",
-     "posno": true
+     "posno": true,
+     "alt": "Posna proja sa namazom od tune i ajvarom"
     },
     {
      "jelo": "Raw kocka od šargarepe sa kremom od indijskog oraha",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Riblji paprikaš sa bukovačama i pireom od krompira",
-     "posno": true
+     "posno": true,
+     "alt": "Paprikaš od sočiva sa pirinčem"
     },
     {
      "jelo": "Falafel sa kus kusom, pečenom cveklom i tahini dipom",
-     "posno": true
+     "posno": true,
+     "alt": "Oslić u lepinji sa salatom i ajvarom"
     }
    ],
    [
     {
      "jelo": "Otvoreni sendvič sa musom od tune, kremom od avokada i pečenim paradajzom",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa sardinom i povrćem"
     },
     {
      "jelo": "Posni kolač od jabuke i cimeta sa kremom od urmi",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Orada sa salsom od paradajza i maslina, uz pire od celera i integralni pirinač",
-     "posno": true
+     "posno": true,
+     "alt": "Pastrmka sa krompirom i blitvom"
     },
     {
      "jelo": "Tortilja sa pečenim povrćem, humusom od pečene paprike i hrskavom leblebijom",
-     "posno": true
+     "posno": true,
+     "alt": "Tuna sa pečenim krompirom i salatom"
     }
    ],
    [
     {
      "jelo": "Bejgl sa posnim namazom od indijskog oraha, krastavcem i rukolom",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa ajvarom, pečenom paprikom i namazom od tune"
     },
     {
      "jelo": "Posni čokoladni mafin sa kremom od kikiriki putera",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Brancin sa sosom od limuna i kapara, uz pire od krompira i boraniju",
-     "posno": true
+     "posno": true,
+     "alt": "Oslić sa blitvom i krompirom"
     },
     {
      "jelo": "Činija sa sočivom, bulgurom, pečenom bundevom i tahini dipom",
-     "posno": true
+     "posno": true,
+     "alt": "Gambori sa pirinčem i povrćem"
     }
    ],
    [
     {
      "jelo": "Posna ovsena pita sa tikvicama i šargarepom, uz mus od tune i zelenu salatu",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa sardinom, paradajzom i lukom"
     },
     {
      "jelo": "Raw brownie sa orasima i kremom od maline",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Losos sa sosom od pomorandže, uz pire od batata i basmati pirinač",
-     "posno": true
+     "posno": true,
+     "alt": "Tuna sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Heljdine nudle sa lignjama, kineskim kupusom i susamom",
-     "posno": true
+     "posno": true,
+     "alt": "Leblebija sa kus kusom i salatom"
     }
    ],
    [
     {
      "jelo": "Fritata od leblebijinog brašna sa krompirom i spanaćem, uz zelenu salatu",
-     "posno": true
+     "posno": true,
+     "alt": "Posna proja sa namazom od tune i ajvarom"
     },
     {
      "jelo": "Posni mafin od banane i ovsa sa kakao kremom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Pastrmka sa sosom od pečuraka, uz pire od celera i kus kus",
-     "posno": true
+     "posno": true,
+     "alt": "Oslić sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Gambori sa limunom i belim lukom, kinoa sa povrćem i salsa od paradajza",
-     "posno": true
+     "posno": true,
+     "alt": "Sočivo sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Posna kukuruzna pita sa spanaćem, uz mus od tune",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa sardinom, paradajzom i lukom"
     },
     {
      "jelo": "Raw kocka od kakaa i lešnika",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Brancin sa zelenim sosom, uz pire od krompira i pečenu šargarepu",
-     "posno": true
+     "posno": true,
+     "alt": "Oslić sa blitvom i krompirom"
     },
     {
      "jelo": "Tortilja sa falafelom, kupusom i tahini dipom",
-     "posno": true
+     "posno": true,
+     "alt": "Tuna sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Ovsena kaša na ovsenom mleku sa jabukom, cimetom, orasima i biljnim proteinom",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa namazom od tune i povrćem"
     },
     {
      "jelo": "Posni ovseni kolač sa jabukom i kremom od indijskog oraha",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Ćufte od sočiva i povrća u sosu od paradajza, uz pire od krompira",
-     "posno": true
+     "posno": true,
+     "alt": "Losos sa pirinčem i salatom"
     },
     {
      "jelo": "Oslić na marokanski način sa kus kusom, pečenom šargarepom i dipom od mente",
-     "posno": true
+     "posno": true,
+     "alt": "Gambori sa pirinčem i blitvom"
     }
    ],
    [
     {
      "jelo": "Posne ovsene palačinke sa kremom od lešnika i malinom",
-     "posno": true
+     "posno": true,
+     "alt": "Posna proja sa ajvarom i sardinom"
     },
     {
      "jelo": "Posni chia puding sa kakaom i višnjom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Losos sa sosom od pomorandže, uz pire od celera i jasmin pirinač",
-     "posno": true
+     "posno": true,
+     "alt": "Tuna sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Činija sa hrskavom leblebijom, bulgurom, pečenim povrćem i tahini dipom",
-     "posno": true
+     "posno": true,
+     "alt": "Pasulj sa pečenim krompirom i salatom"
     }
    ],
    [
     {
      "jelo": "Burito sa musom od tune, kukuruzom i avokadom",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa sardinom i povrćem"
     },
     {
      "jelo": "Banana bread sa kremom od lešnika i kakaa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Orada u sosu od paradajza i bosiljka, uz pire od karfiola i orzo",
-     "posno": true
+     "posno": true,
+     "alt": "Brancin sa krompirom i blitvom"
     },
     {
      "jelo": "Pirinčane nudle sa lignjama, pečurkama i povrćem na kineski način",
-     "posno": true
+     "posno": true,
+     "alt": "Sočivo sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Otvoreni sendvič sa kremom od avokada, pečenim pečurkama i posnim namazom od indijskog oraha",
-     "posno": true
+     "posno": true,
+     "alt": "Posna proja sa namazom od tune i ajvarom"
     },
     {
      "jelo": "Posni brownie od urmi sa kremom od kokosa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Kari od leblebije i spanaća, uz pire od batata i integralni pirinač",
-     "posno": true
+     "posno": true,
+     "alt": "Losos sa spanaćem i pirinčem"
     },
     {
      "jelo": "Gambori na mediteranski način sa kinoom, pečenim povrćem i salsom od paradajza",
-     "posno": true
+     "posno": true,
+     "alt": "Tuna sa kus kusom i salatom"
     }
    ],
    [
     {
      "jelo": "Posni bejgl sa musom od tune, krastavcem i rukolom",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa sardinom, paradajzom i lukom"
     },
     {
      "jelo": "Posni mafin od kakaa i višnje sa kremom od kokosa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Pastrmka sa sosom od badema, uz pire od krompira i boraniju",
-     "posno": true
+     "posno": true,
+     "alt": "Losos sa blitvom i krompirom"
     },
     {
      "jelo": "Tortilja sa hrskavim oslićem, krastavcem i tahini dipom",
-     "posno": true
+     "posno": true,
+     "alt": "Leblebija sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Fritata od leblebijinog brašna sa krompirom i paprikom, uz zelenu salatu",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa namazom od tune i povrćem"
     },
     {
      "jelo": "Kolač od bundeve i cimeta sa kremom od urmi",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Skuša sa sosom od majkine dušice i limuna, uz pire od bundeve i bulgur",
-     "posno": true
+     "posno": true,
+     "alt": "Oslić sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Činija sa tunom, basmati pirinčem, brokolijem i dipom od senfa",
-     "posno": true
+     "posno": true,
+     "alt": "Salata od pasulja sa pirinčem, paradajzom i krastavcem"
     }
    ],
    [
     {
      "jelo": "Ovsena kaša sa kakaom, malinom i biljnim proteinom",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa namazom od tune, paradajzom i krastavcem"
     },
     {
      "jelo": "Raw čizkejk od indijskog oraha sa borovnicama",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Oslić sa sosom od kapara, uz pire od celera i pečeni krompir",
-     "posno": true
+     "posno": true,
+     "alt": "Pastrmka sa blitvom i krompirom"
     },
     {
      "jelo": "Pirinčane nudle sa gamborima, šargarepom i kikiriki sosom",
-     "posno": true
+     "posno": true,
+     "alt": "Lignje sa pirinčem i povrćem"
     }
    ],
    [
     {
      "jelo": "Burito sa pečenim povrćem, hrskavom leblebijom i kremom od avokada",
-     "posno": true
+     "posno": true,
+     "alt": "Posna proja sa sardinom i ajvarom"
     },
     {
      "jelo": "Posni kolač od višnje i ovsa sa kremom od kokosa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Losos sa sosom od meda i senfa, uz pire od batata i kinou",
-     "posno": true
+     "posno": true,
+     "alt": "Brancin sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Činija sa puter pasuljem, heljdom, pečenom paprikom i pesto dipom",
-     "posno": true
+     "posno": true,
+     "alt": "Tuna sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Otvoreni sendvič sa musom od tune, kremom od avokada i rukolom",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa sardinom i povrćem"
     },
     {
      "jelo": "Posni kolač od maka i limuna sa kremom od indijskog oraha",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Pastrmka sa sosom od mirođije, uz pire od brokolija i pečeni krompir",
-     "posno": true
+     "posno": true,
+     "alt": "Orada sa pirinčem i salatom"
     },
     {
      "jelo": "Pljeskavice od sočiva i povrća sa kinoom i dipom od pečene paprike",
-     "posno": true
+     "posno": true,
+     "alt": "Oslić u lepinji sa salatom"
     }
    ],
    [
     {
      "jelo": "Posna ovsena pita sa brokolijem, uz mus od tune",
-     "posno": true
+     "posno": true,
+     "alt": "Posna proja sa sardinom i ajvarom"
     },
     {
      "jelo": "Ovsene kocke sa jabukom i kremom od urmi",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Losos sa sosom od pečene paprike, uz pire od karfiola i kus kus",
-     "posno": true
+     "posno": true,
+     "alt": "Tuna sa pirinčem i salatom"
     },
     {
      "jelo": "Činija sa falafelom, pečenim batatom, kupus salatom i tahini dipom",
-     "posno": true
+     "posno": true,
+     "alt": "Pljeskavica od sočiva u lepinji sa salatom i ajvarom"
     }
    ],
    [
     {
      "jelo": "Posne ovsene palačinke sa bananom i kremom od kikiriki putera",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa namazom od tune i povrćem"
     },
     {
      "jelo": "Posni raw kolač sa kokosom i čokoladom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Tuna sa sosom od paradajza i maslina, uz pire od celera i integralni pirinač",
-     "posno": true
+     "posno": true,
+     "alt": "Oslić sa pečenim krompirom i salatom"
     },
     {
      "jelo": "Heljdine nudle sa gamborima, povrćem i sosom od đumbira",
-     "posno": true
+     "posno": true,
+     "alt": "Leblebija sa pečenim krompirom i salatom"
     }
    ],
    [
     {
      "jelo": "Fritata od leblebijinog brašna sa krompirom i paprikom, uz zelenu salatu",
-     "posno": true
+     "posno": true,
+     "alt": "Posna proja sa namazom od tune i ajvarom"
     },
     {
      "jelo": "Posni kolač od čokolade i banane sa kremom od kokosa",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Brancin u sosu od belog luka i peršuna, uz pire od šargarepe i heljdu",
-     "posno": true
+     "posno": true,
+     "alt": "Losos sa blitvom i krompirom"
     },
     {
      "jelo": "Tortilja sa lignjama, salatom od kupusa i dipom od mente",
-     "posno": true
+     "posno": true,
+     "alt": "Pasulj sa pirinčem i salatom"
     }
    ],
    [
     {
      "jelo": "Bejgl sa kremom od avokada, pečenom paprikom i musom od lososa",
-     "posno": true
+     "posno": true,
+     "alt": "Integralni hleb sa sardinom, paradajzom i lukom"
     },
     {
      "jelo": "Raw kolač sa malinom i bademom",
-     "posno": true
+     "posno": true,
+     "alt": null
     },
     {
      "jelo": "Gulaš od sočiva i povrća, uz pire od brokolija i pečeni batat",
-     "posno": true
+     "posno": true,
+     "alt": "Tuna sa pirinčem i povrćem"
     },
     {
      "jelo": "Oslić sa kinoom, pečenim povrćem i čimičuri salsom",
-     "posno": true
+     "posno": true,
+     "alt": "Gambori sa pirinčem i blitvom"
     }
    ]
   ]

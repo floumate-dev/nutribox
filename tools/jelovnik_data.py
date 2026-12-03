@@ -9,8 +9,9 @@ in those files reads only this data, so a new 3-week menu needs no other change.
 Then: python3 tools/build_webflow.py build (see webflow/jelovnik/README.md).
 
 Data shapes:
-  Jelovnik: days [[short, "d.m.", long]], weeks [[tab label, title tail]], m[meni][dan][obrok] = [jelo, posno 0/1]
-  Main:     {sve, 0..4}: 18 example dishes [jelo, meni, obrok, posno 0/1] from week 1
+  Jelovnik: days [[short, "d.m.", long]], weeks [[tab label, title tail]],
+            m[meni][dan][obrok] = [jelo, posno 0/1] or [jelo, posno 0/1, alternativa] (izbor B; užina nema)
+  Main:     {sve, 0..4}: 18 example dishes [jelo, meni, obrok, posno 0/1, alternativa ili ""] from week 1
 Menus (index): 0 Balance, 1 Fish, 2 Vegetarijanski, 3 Vegan, 4 Posno.
 """
 import csv
@@ -81,7 +82,7 @@ def examples(m):
             d = m[MENUS[mi]][dy][ml]
             if d['jelo'] not in seen:
                 seen.add(d['jelo'])
-                rows.append((d['jelo'], mi, ml, int(d['posno'])))
+                rows.append((d['jelo'], mi, ml, int(d['posno']), d.get('alt') or ''))
             if len(rows) == 18:
                 break
         return rows
@@ -114,10 +115,12 @@ def main(src):
         name = (lambda s: s) if lang == 'sr' else (lambda s, l=lang: tr[s][l])
         days = [day_row(lang, x) for x in dates]
         weeks = [week_row(lang, dates[w * 7], dates[w * 7 + 6]) for w in range(3)]
-        m = [[[[name(x['jelo']), int(x['posno'])] for x in day] for day in d['m'][mn]] for mn in MENUS]
+        m = [[[[name(x['jelo']), int(x['posno'])] + ([name(x['alt'])] if x.get('alt') else []) for x in day]
+               for day in d['m'][mn]] for mn in MENUS]
+        has_alt = any(x.get('alt') for mn in MENUS for day in d['m'][mn] for x in day)
         y, mo, da = dates[0].year, dates[0].month - 1, dates[0].day
         jel = ('  jelovnik() {\n'
-               f'    // {note}: m[meni][dan][obrok] = [jelo, posno]; meniji Balance, Fish, Vegetarijanski, Vegan, Posno. Bez kcal i makroa po jelu (PDF ih nema).\n'
+               f'    // {note}: m[meni][dan][obrok] = [jelo, posno' + (', alternativa (izbor B; užina nema)' if has_alt else '') + ']; meniji Balance, Fish, Vegetarijanski, Vegan, Posno. Bez kcal i makroa po jelu (PDF ih nema).\n'
                '    return {\n'
                f'      start: [{y}, {mo}, {da}],\n'
                f'      days: {jd(days)},\n'
@@ -126,9 +129,9 @@ def main(src):
                '    };\n  }\n')
         replace_method(repo / 'design' / ('Jelovnik.dc.html' if lang == 'sr' else f'Jelovnik.{lang}.dc.html'), jel)
         main_m = ('  jelovnik() {\n'
-                  f'    // po filteru: [jelo, meni, obrok, posno], primeri iz prve nedelje; {note}\n'
+                  f'    // po filteru: [jelo, meni, obrok, posno, alternativa], primeri iz prve nedelje; {note}\n'
                   '    return {\n' + ',\n'.join(
-                      f'      "{k}": [\n' + ',\n'.join('        ' + jd([name(r[0]), r[1], r[2], r[3]]) for r in rows) + '\n      ]'
+                      f'      "{k}": [\n' + ',\n'.join('        ' + jd([name(r[0]), r[1], r[2], r[3], name(r[4]) if r[4] else '']) for r in rows) + '\n      ]'
                       for k, rows in ex.items()) + '\n    };\n  }\n')
         replace_method(repo / 'design' / ('Main.dc.html' if lang == 'sr' else f'Main.{lang}.dc.html'), main_m)
     print('ok', note, {k: len(v) for k, v in ex.items()})
