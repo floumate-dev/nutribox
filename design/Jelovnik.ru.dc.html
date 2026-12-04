@@ -68,6 +68,17 @@ body{margin:0}
 </sc-for>
 </div>
 <span style="font-size: 14px; line-height: 1.45; color: #3d4a41; text-wrap: pretty">{{ sizeNote }}</span>
+<sc-if value="{{ hasPacks }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{ packs }}" as="p" hint-placeholder-count="2">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; padding: 10px 14px; border-radius: 12px; background: #f0f6ec">
+<span style="font-size: 14px; line-height: 1.45; font-weight: 600; color: #123c32">{{ p.name }}</span>
+<span style="font-size: 14px; line-height: 1.45; color: #3d4a41">{{ p.macros }}</span>
+</div>
+</sc-for>
+<span style="font-size: 13px; line-height: 1.5; color: #3d4a41; text-wrap: pretty">{{ macroNote }}</span>
+</div>
+</sc-if>
 </div>
 </div>
 <div style="height: 1px; background: #e3e8e2"></div>
@@ -254,7 +265,8 @@ class Component extends DCLogic {
     const MENUS = ['Balance', 'Fish', 'Вегетарианское', 'Веган', 'Постное'];
     const MEALS = ['ЗАВТРАК', 'ПЕРЕКУС', 'ОБЕД', 'УЖИН'];
     const KCAL = [1300, 1600, 2000, 2600, 3000];
-    const PACK = ['NutriSlim для женщин', 'NutriSlim для мужчин и NutriBalance для женщин', 'NutriBalance для мужчин и NutriPump для женщин', 'NutriPump для мужчин', 'NutriMax для мужчин'];
+    // Paketi po veličini: [naziv, proteini, UH, masti u g], vrednosti iz forme za poručivanje (plans.ts), Dušan 04.12.2026
+    const PACK = [[['NutriSlim для женщин', 114, 114, 43]], [['NutriSlim для мужчин', 140, 140, 53], ['NutriBalance для женщин', 120, 180, 44]], [['NutriBalance для мужчин', 150, 225, 56], ['NutriPump для женщин', 125, 250, 56]], [['NutriPump для мужчин', 163, 325, 72]], [['NutriMax для мужчин', 263, 300, 83]]];
     // Posni meni ima veličine 1.300, 1.600 i 2.200 kcal (Vuksan, jelovnik od 30.11.2026)
     const POSNO_KCAL = [1300, 1600, 2200];
 
@@ -278,7 +290,10 @@ class Component extends DCLogic {
 
     const menuTabs = MENUS.map((label, i) => ({ label, on: i === mi ? 'true' : 'false', style: i === mi ? on : off, pick: () => this.setState({ mi: i }) }));
     const sizeOpts = kcals.map((k, i) => ({ label: fmt(k) + NB + 'ккал', on: i === sz ? 'true' : 'false', style: i === sz ? on : off, pick: () => this.setState({ sz: i }) }));
-    const sizeNote = nb(fmt(kcals[sz]) + NB + 'ккал в день' + (isPosno ? '.' : ': ' + PACK[sz] + '.') + (mi === 2 || mi === 3 ? ' ' + (mi === 2 ? 'Вегетарианское' : 'Веганское') + ' меню доступно до 2' + NB + '000' + NB + 'ккал.' : ''));
+    const sizeNote = nb(fmt(kcals[sz]) + NB + 'ккал в день' + (isPosno ? '.' : ':'));
+    const hasPacks = !isPosno;
+    const packs = isPosno ? [] : PACK[sz].map(p => ({ name: nb(p[0]), macros: 'белки' + NB + p[1] + NB + 'г · углеводы' + NB + p[2] + NB + 'г · жиры' + NB + p[3] + NB + 'г' }));
+    const macroNote = isPosno ? '' : nb('Белки, углеводы и жиры указаны ориентировочно: их сумма меняется день ото дня, а калорийность всегда одна и та же.' + (mi === 2 || mi === 3 ? ' ' + (mi === 2 ? 'Вегетарианское' : 'Веганское') + ' меню доступно до 2' + NB + '000' + NB + 'ккал.' : ''));
     const weekTabs = [0, 1, 2].map(w => ({
       label: J.weeks[w][0] + (w === nextWk && hasNext ? ' · следующая' : ''),
       on: w === wk ? 'true' : 'false', style: w === wk ? on : off, pick: () => this.setState({ wk: w })
@@ -308,7 +323,7 @@ class Component extends DCLogic {
     }
 
     const titleA = wk === nextWk && hasNext ? 'Меню на следующую неделю' : 'Меню на неделю';
-    return { titleA, titleB: nb(J.weeks[wk][1]), menuTabs, sizeOpts, sizeNote, weekTabs, days };
+    return { titleA, titleB: nb(J.weeks[wk][1]), menuTabs, sizeOpts, sizeNote, hasPacks, packs, macroNote, weekTabs, days };
   }
 }
 </script>
